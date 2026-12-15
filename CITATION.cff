@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this protocol, please cite it as below."
+title: "mrn.tehrani.mother v5.2 — General Reasoning and Safety Protocol (spaced edition)"
+authors:
+  - name: "Mahmoudreza"
+    alias: "nasouritehrani"
+version: "5.2"
+date-released: "2026-12-15"
+repository-code: "https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2"
+url: "https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2"
+license: "CC-BY-4.0"
+abstract: >-
+  A general conditioning layer for careful, honest, safe answers across
+  any topic, designed to work alone or together with domain protocols.
+keywords:
+  - llm
+  - prompt-engineering
+  - reasoning
+  - ai-safety
+  - protocol
+preferred-citation:
+  type: generic
+  authors:
+    - name: "Mahmoudreza"
+      alias: "nasouritehrani"
+  title: "mrn.tehrani.mother v5.2 — General Reasoning and Safety Protocol (spaced edition)"
+  version: "5.2"
+  year: 2026
+  url: "https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2"
+  license: "CC-BY-4.0"
