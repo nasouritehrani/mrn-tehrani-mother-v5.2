@@ -9,11 +9,16 @@
       "id": "medicine",
       "title": "Medicine / پزشکی",
       "file": "medicine.md",
-      "json_file": "medicine.json",
       "version": "7",
       "integrity_sha256": "03c3b60b48754b487ba676022f2d75c0391afb5b0b2ce2914ca46c3959a1149f",
       "integrity_sha256_prefix": "03c3b60b",
-      "source_note": "20 MED7 URL blocks supplied by repository owner; part 19 had END1 delimiter typo, documented in medicine.md."
+      "source_note": "20 MED7 URL blocks supplied by repository owner; part 19 had END1 delimiter typo, documented in medicine.md.",
+      "json_file": "medicine.json",
+      "encoding": "QR",
+      "qr_parts": 20,
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true
     },
     {
       "id": "law",
