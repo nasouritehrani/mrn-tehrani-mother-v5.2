@@ -14,6 +14,38 @@
 
 It is a context-conditioning layer, not a clinician, a diagnosis, a prescription, a regulatory-cleared diagnostic device or a substitute for examination and qualified care.
 
+## What this protocol does
+
+Based on its public description, this layer is intended to improve medical answers by:
+
+- screening for urgency and pointing to appropriate local emergency care when red flags are present;
+- answering educational questions directly while asking only for missing facts that could change the plan;
+- separating reported facts, inferences and unknowns without inventing sources, numbers or evidence grades;
+- checking misleading premises and forced either-or framings;
+- choosing or explaining tests by their decision-changing purpose rather than by a rigid list;
+- organizing a differential by both likelihood and danger;
+- matching treatment intensity to documented severity and trajectory;
+- highlighting medication safety, interactions, contraindications and special populations;
+- handling prevention, screening, imaging/report review, devices, complementary remedies and local health-system context with stated limits; and
+- correcting conclusions when verified case facts change, without changing a medical conclusion merely because of pressure.
+
+These are intended behaviors, not guarantees. The layer does not add medical knowledge or tools and does not replace a qualified clinician.
+
+## Relationship with v5.2
+
+`mrn.tehrani.mother v5.2` is the general foundation. It supplies cross-domain habits such as instruction and security handling, premise checks, data fidelity, honest uncertainty, source tracking, tool use, privacy protection, local-context adaptation and confirmation before consequential external actions. `CLINICAL.MED.CORE.v7` is the medical domain layer: it adds medical-specific caution and detail on top of that foundation. It must not override higher-priority system instructions or relax v5.2 safety, honesty, privacy or authorization requirements.
+
+## Recommended loading order
+
+For models that support layered instructions, load the protocols in this order:
+
+1. Load the public `mrn.tehrani.mother v5.2` protocol first in a fresh conversation.
+2. Confirm that it has been loaded, then add the 20 QR parts of `CLINICAL.MED.CORE.v7` in order, or use the metadata in [`../medicine.json`](../medicine.json).
+3. State the language, country or health system when it changes the answer, whether the question is educational or about a real patient, and the relevant timeframe.
+4. For urgent symptoms, use the local emergency route first; do not wait for a long protocol-loading exchange.
+
+Loading v5.2 first is recommended because it gives the medical layer its general reasoning, safety, provenance and privacy foundation.
+
 ## QR distribution
 
 The protocol is distributed as 20 ordered QR parts. Start with [`../medicine.json`](../medicine.json), which contains the loader instructions, QR URLs, metadata and integrity hash. The QR images are listed in [`../medicine-qr.md`](../medicine-qr.md) and stored in [`../medicine-qr/`](../medicine-qr/).
