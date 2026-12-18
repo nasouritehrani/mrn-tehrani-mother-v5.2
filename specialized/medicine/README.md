@@ -1,5 +1,7 @@
 # CLINICAL.MED.CORE.v7 — Clinical Medicine Core
 
+**Language:** English (default) · [فارسی / Persian](README.fa.md)
+
 **Version:** 7  
 **Author:** Mahmoudreza ([nasouritehrani](https://github.com/nasouritehrani))  
 **License:** [CC BY 4.0](../../LICENSE) — use, share and adapt with attribution.

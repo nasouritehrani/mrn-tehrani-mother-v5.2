@@ -1,5 +1,7 @@
 # CLINICAL.MED.CORE.v7 — هستهٔ پروتکل پزشکی بالینی
 
+**زبان:** فارسی · [English (default)](README.md)
+
 **نسخه:** ۷  
 **نویسنده:** محمودرضا ([nasouritehrani](https://github.com/nasouritehrani))  
 **مجوز:** [CC BY 4.0](../../LICENSE) — استفاده، اشتراک‌گذاری و اقتباس با ذکر نویسنده.
