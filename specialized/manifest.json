@@ -8,7 +8,12 @@
     {
       "id": "medicine",
       "title": "Medicine / پزشکی",
-      "file": "medicine.md"
+      "file": "medicine.md",
+      "json_file": "medicine.json",
+      "version": "7",
+      "integrity_sha256": "03c3b60b48754b487ba676022f2d75c0391afb5b0b2ce2914ca46c3959a1149f",
+      "integrity_sha256_prefix": "03c3b60b",
+      "source_note": "20 MED7 URL blocks supplied by repository owner; part 19 had END1 delimiter typo, documented in medicine.md."
     },
     {
       "id": "law",
@@ -96,6 +101,7 @@
       "file": "linguistics.md"
     }
   ],
-  "status": "awaiting_user_protocol_json",
-  "note": "Domain protocol files are intentionally empty placeholders until the owner supplies each protocol JSON."
+  "status": "partially_populated",
+  "note": "Domain protocol files are intentionally empty placeholders until the owner supplies each protocol JSON.",
+  "last_updated": "2026-12-19"
 }
