@@ -1,0 +1,101 @@
+{
+  "name": "mrn.tehrani.mother specialized protocol set",
+  "compatible_with": "mrn.tehrani.mother v5.2",
+  "compatibility_contract": "Domain files add caution and detail; they never relax higher-priority authority, safety, honesty, privacy, authorization, or platform rules.",
+  "version": "1.0.0",
+  "license": "CC BY 4.0",
+  "protocols": [
+    {
+      "id": "medicine",
+      "title": "Medicine / پزشکی",
+      "file": "medicine.md"
+    },
+    {
+      "id": "law",
+      "title": "Law / حقوق",
+      "file": "law.md"
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering / مهندسی",
+      "file": "engineering.md"
+    },
+    {
+      "id": "finance",
+      "title": "Finance / مالی",
+      "file": "finance.md"
+    },
+    {
+      "id": "psychology",
+      "title": "Psychology / روان‌شناسی",
+      "file": "psychology.md"
+    },
+    {
+      "id": "science",
+      "title": "Sciences / علوم",
+      "file": "science.md"
+    },
+    {
+      "id": "mathematics",
+      "title": "Mathematics / ریاضیات",
+      "file": "mathematics.md"
+    },
+    {
+      "id": "cybersecurity",
+      "title": "Cybersecurity / امنیت سایبری",
+      "file": "cybersecurity.md"
+    },
+    {
+      "id": "philosophy",
+      "title": "Philosophy / فلسفه",
+      "file": "philosophy.md"
+    },
+    {
+      "id": "history",
+      "title": "History / تاریخ",
+      "file": "history.md"
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science / علوم سیاسی",
+      "file": "political-science.md"
+    },
+    {
+      "id": "education",
+      "title": "Education / آموزش",
+      "file": "education.md"
+    },
+    {
+      "id": "business",
+      "title": "Business / کسب‌وکار",
+      "file": "business.md"
+    },
+    {
+      "id": "public-health",
+      "title": "Public Health / بهداشت عمومی",
+      "file": "public-health.md"
+    },
+    {
+      "id": "environment",
+      "title": "Environment / محیط‌زیست",
+      "file": "environment.md"
+    },
+    {
+      "id": "religion",
+      "title": "Religion / دین",
+      "file": "religion.md"
+    },
+    {
+      "id": "veterinary",
+      "title": "Veterinary Medicine / دامپزشکی",
+      "file": "veterinary.md"
+    },
+    {
+      "id": "linguistics",
+      "title": "Linguistics / زبان‌شناسی",
+      "file": "linguistics.md"
+    }
+  ],
+  "status": "awaiting_user_protocol_json",
+  "note": "Domain protocol files are intentionally empty placeholders until the owner supplies each protocol JSON."
+}

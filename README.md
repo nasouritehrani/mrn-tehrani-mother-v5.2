@@ -96,3 +96,6 @@ SHA-256 of the decoded protocol text (after concatenating all 14 QR parts):
 ## License
 
 This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may share and adapt it for any purpose, even commercially, provided you give appropriate credit to Mahmoudreza ([@nasouritehrani](https://github.com/nasouritehrani)), provide a link to the license, and indicate if changes were made. See the `LICENSE` file for the full legal text.
+
+## Compatible specialized protocols
+For composable domain layers, see the [specialized protocol catalog](specialized/README.md).
