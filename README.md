@@ -9,6 +9,8 @@
 **Language:** English (default) · [فارسی / Persian](README.fa.md)
 [Quick Start](QUICKSTART.md) · [Protocol in QR form](protocol-qr.md)
 
+**Complete English suite:** [view all four protocol sections on one page](protocol-suite-en.md)
+
 ## Purpose
 
 A general conditioning layer for careful, honest, safe answers across any topic, designed to work alone or together with domain protocols.
