@@ -1,9 +1,9 @@
 # CLINICAL.MED.CORE.v7 — Clinical Medicine Core
 
-**Languages:** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt.md) · [Español](README.es.md)
+**Language:** English (default) · [فارسی / Persian](README.fa.md)
 
-**Version:** 7  
-**Author:** Mahmoudreza ([nasouritehrani](https://github.com/nasouritehrani))  
+**Version:** 7
+**Author:** Mahmoudreza ([nasouritehrani](https://github.com/nasouritehrani))
 **License:** [CC BY 4.0](../../LICENSE) — use, share and adapt with attribution.
 
 [QR distribution](../medicine-qr.md) · [QR metadata and loader](../medicine.json) · [Full loading evaluation report](../../protocol-evaluation-report-en.md)

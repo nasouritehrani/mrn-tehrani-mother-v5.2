@@ -6,7 +6,7 @@
 **Author:** Mahmoudreza ([@nasouritehrani](https://github.com/nasouritehrani))
 **Edition:** v5.2, spaced edition (the same content as the full edition, written with spaces instead of underscores)
 
-**Languages:** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt.md) · [Español](README.es.md)
+**Language:** English (default) · [فارسی / Persian](README.fa.md)
 [Quick Start](QUICKSTART.md) · [Protocol in QR form](protocol-qr.md)
 
 ## Purpose
