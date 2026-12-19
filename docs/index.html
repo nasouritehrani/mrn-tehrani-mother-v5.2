@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mrn.tehrani.mother — Integrated Protocol Suite</title>
+  <meta name="description" content="Integrated English and Persian protocol suite with in-page language switching.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">mrn.tehrani.mother</a>
+      <div id="language-toggle" class="language-toggle" role="group" aria-label="Language selector">
+        <span id="language-label" class="language-label">Language</span>
+        <button type="button" class="language-button active" data-language="en">English</button>
+        <button type="button" class="language-button" data-language="fa">فارسی</button>
+      </div>
+    </div>
+  </header>
+  <main class="page-shell">
+    <aside class="intro-card">
+      <p class="eyebrow" id="eyebrow">Integrated protocol suite</p>
+      <h1 id="intro-title">All protocol sections in one page</h1>
+      <p id="intro-text">The complete general protocol, specialized catalog, medicine v7 protocol, evaluation report, PDF, and LLM limitations analysis are integrated below.</p>
+      <div class="status" id="status" aria-live="polite">English</div>
+    </aside>
+    <article id="content" class="markdown-body" aria-live="polite">
+      <div class="loading">Loading…</div>
+    </article>
+  </main>
+  <footer class="footer">
+    <span id="footer-text">The English and Persian suite documents remain available in the repository.</span>
+    <a href="https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2" target="_blank" rel="noopener">GitHub repository</a>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

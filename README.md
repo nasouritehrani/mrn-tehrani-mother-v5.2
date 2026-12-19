@@ -11,6 +11,8 @@
 
 **Complete English suite:** [view all four protocol sections on one page](protocol-suite-en.md)
 
+**Integrated bilingual GitHub Pages:** [open the complete suite with in-page English/فارسی switching](https://nasouritehrani.github.io/mrn-tehrani-mother-v5.2/)
+
 ## Purpose
 
 A general conditioning layer for careful, honest, safe answers across any topic, designed to work alone or together with domain protocols.
