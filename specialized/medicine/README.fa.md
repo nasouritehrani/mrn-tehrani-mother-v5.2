@@ -8,6 +8,8 @@
 
 [English / انگلیسی](README.md) · [توزیع QR](../medicine-qr.md) · [metadata و دستور بارگذاری QR](../medicine.json)
 
+[PDF پروتکل رفتار در اکوسیستم LLM](../../resources/llm-ecosystem-behavior-protocol-fa.pdf) · [گزارش تخصصی محدودیت‌های GPT، Gemini و Claude و کاهش آن‌ها با پروتکل](../../llm-model-limitations-and-protocol-analysis-fa.md)
+
 ## هدف
 
 `CLINICAL.MED.CORE.v7` یک لایهٔ تخصصی است که در ترکیب با `mrn.tehrani.mother v5.2` به پاسخ‌های پزشکی دقیق‌تر، روشن‌تر و ایمن‌تر کمک می‌کند. این پروتکل برای پرسش‌های عمومی و آموزشی پزشکی، توجه به فوریت، استدلال تشخیصی، ایمنی دارو، تفسیر آزمایش و گزارش، پیشگیری، گروه‌های خاص، زمینهٔ محلی، حریم خصوصی و گفت‌وگوی محترمانه دربارهٔ درمان‌های مکمل طراحی شده است.

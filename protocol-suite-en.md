@@ -4,6 +4,8 @@
 
 This single page combines the complete English text of the general protocol, the specialized-protocol catalog, the clinical medicine v7 protocol, and the behavioral evaluation report.
 
+**Supplementary Persian analysis:** [LLM limitations and protocol mitigation report](llm-model-limitations-and-protocol-analysis-fa.md) · [source PDF](resources/llm-ecosystem-behavior-protocol-fa.pdf)
+
 ## Contents
 
 - [General Reasoning and Safety Protocol v5.2](#general-reasoning-and-safety-protocol-v52)
