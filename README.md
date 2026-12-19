@@ -6,7 +6,7 @@
 **Author:** Mahmoudreza ([@nasouritehrani](https://github.com/nasouritehrani))
 **Edition:** v5.2, spaced edition (the same content as the full edition, written with spaces instead of underscores)
 
-[نسخه‌ی فارسی](README.fa.md) · [Quick Start](QUICKSTART.md) · [Protocol in QR form](protocol-qr.md)
+**Language:** English (only) · [Quick Start](QUICKSTART.md) · [Protocol in QR form](protocol-qr.md)
 
 ## Purpose
 
@@ -79,7 +79,8 @@ is needed.
 - `qr/` — the 14 QR images (`part-01.png` … `part-14.png`).
 - `protocol.json` — QR manifest: the 14 QR URLs, loader instructions, and the integrity hash.
 - `QUICKSTART.md` — setup routes, loader prompt, worked example.
-- `README.md` / `README.fa.md` — this introduction, in English and Persian.
+- `README.md` — the English introduction and language entry point.
+- `protocol-evaluation-report-en.md` — the full English behavioral evaluation report.
 - `CITATION.cff` — citation metadata (powers GitHub's "Cite this repository").
 
 ## Citation
@@ -99,3 +100,5 @@ This work is licensed under the Creative Commons Attribution 4.0 International L
 
 ## Compatible specialized protocols
 For composable domain layers, see the [specialized protocol catalog](specialized/README.md).
+
+The sequential-loading evaluation of v5.2 with the medical layer is documented in the [full English evaluation report](protocol-evaluation-report-en.md).

@@ -1,10 +1,10 @@
 # CLINICAL.MED.CORE.v7
 
-صفحه‌های چندزبانهٔ پروتکل پزشکی:
+**Language:** English (only)
 
-- [English / صفحهٔ انگلیسی](medicine/README.md)
-- [فارسی / صفحهٔ فارسی](medicine/README.fa.md)
-- [توزیع ۲۰ قطعهٔ QR](medicine-qr.md)
-- [فایل metadata و دستور بارگذاری QR](medicine.json)
+- [English protocol page](medicine/README.md)
+- [20-part QR distribution](medicine-qr.md)
+- [QR metadata and loading instructions](medicine.json)
+- [Full English loading evaluation report](../protocol-evaluation-report-en.md)
 
-این پروتکل تحت CC BY 4.0 منتشر شده و استفاده یا اقتباس از آن با ذکر نام **Mahmoudreza**، پیوند به مخزن، پیوند به مجوز و اعلام تغییرات مجاز است.
+This protocol is released under CC BY 4.0. Use and adaptation are permitted with credit to **Mahmoudreza**, a repository link, a license link and an indication of changes.

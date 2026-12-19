@@ -1,8 +1,10 @@
 # Specialized protocols compatible with mrn.tehrani.mother v5.2
 
+**Language:** English (only)
+
 This directory reserves composable domain-layer files. The 18 domain protocol files are intentionally empty placeholders until the repository owner supplies each protocol JSON. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
 
-See [`manifest.json`](manifest.json) for the machine-readable catalog, [`TEMPLATE.md`](TEMPLATE.md) for authoring, and [`README.fa.md`](README.fa.md) for the Persian guide.
+See [`manifest.json`](manifest.json) for the machine-readable catalog, [`TEMPLATE.md`](TEMPLATE.md) for authoring, and the [full English protocol-loading evaluation report](../protocol-evaluation-report-en.md).
 
 ## Setup
 

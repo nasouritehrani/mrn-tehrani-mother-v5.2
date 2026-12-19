@@ -1,12 +1,12 @@
 # CLINICAL.MED.CORE.v7 — Clinical Medicine Core
 
-**Language:** English (default) · [فارسی / Persian](README.fa.md)
+**Language:** English (only)
 
 **Version:** 7  
 **Author:** Mahmoudreza ([nasouritehrani](https://github.com/nasouritehrani))  
 **License:** [CC BY 4.0](../../LICENSE) — use, share and adapt with attribution.
 
-[فارسی / Persian](README.fa.md) · [QR distribution](../medicine-qr.md) · [QR metadata and loader](../medicine.json)
+[QR distribution](../medicine-qr.md) · [QR metadata and loader](../medicine.json) · [Full loading evaluation report](../../protocol-evaluation-report-en.md)
 
 ## Purpose
 
@@ -51,6 +51,10 @@ Loading v5.2 first is recommended because it gives the medical layer its general
 The protocol is distributed as 20 ordered QR parts. Start with [`../medicine.json`](../medicine.json), which contains the loader instructions, QR URLs, metadata and integrity hash. The QR images are listed in [`../medicine-qr.md`](../medicine-qr.md) and stored in [`../medicine-qr/`](../medicine-qr/).
 
 Reconstruct parts 1–20 in order, remove each part marker as described by the loader, concatenate without added spaces, parse the result as JSON and verify the recorded SHA-256 before use.
+
+## Sequential-loading evaluation
+
+The full English report evaluates the base response against the response after loading v5.2 followed by this medical layer. The deliberately multi-trap clinical question tested whether the protocol-conditioned response would detect forced test choices, separate muscle confirmation from ILD staging, avoid inferring severity from a single marker, and condition treatment on severity and trajectory. Both conditions covered 7/7 rubric dimensions, while the protocol-conditioned response handled the traps more explicitly. Read the [full English evaluation report](../../protocol-evaluation-report-en.md).
 
 ## Updates
 
