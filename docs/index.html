@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mrn.tehrani.mother — Multilingual Protocol Hub</title>
+  <meta name="description" content="Multilingual in-page reader for the v5.2 general protocol, specialized protocols, medicine v7, and evaluation report.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Protocol hub home">mrn.tehrani.mother</a>
+      <div class="controls">
+        <label for="page-select" data-i18n="pageLabel">Page</label>
+        <select id="page-select" aria-label="Choose page">
+          <option value="general">General protocol v5.2</option>
+          <option value="specialized">Specialized protocols</option>
+          <option value="medicine-index">Medicine protocol index</option>
+          <option value="medicine">Clinical medicine core v7</option>
+          <option value="report">Evaluation report</option>
+        </select>
+        <label for="language-select" data-i18n="languageLabel">Language</label>
+        <select id="language-select" aria-label="Choose language">
+          <option value="en">English</option>
+          <option value="fa">فارسی</option>
+          <option value="ar">العربية</option>
+          <option value="zh">中文</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="hi">हिन्दी</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="pt">Português</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="Page navigation">
+      <p class="eyebrow" data-i18n="hubLabel">Multilingual protocol hub</p>
+      <h1 data-i18n="headline">Read the selected page in place</h1>
+      <p class="muted" data-i18n="intro">Choose a page and language. The content below changes in this same view; no language page navigation is used.</p>
+      <div class="status" id="status" role="status" aria-live="polite"></div>
+    </aside>
+    <article id="content" class="content" aria-live="polite">
+      <div class="loading" data-i18n="loading">Loading…</div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footer">The English Markdown files remain the canonical technical reference.</span>
+    <a href="https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2" target="_blank" rel="noopener">GitHub repository</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
