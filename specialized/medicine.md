@@ -1,6 +1,6 @@
 # CLINICAL.MED.CORE.v7
 
-**Language:** English (only)
+**Languages:** [English](medicine.md) · [فارسی](medicine/README.fa.md) · [العربية](medicine/README.ar.md) · [中文](medicine/README.zh.md) · [Français](medicine/README.fr.md) · [Deutsch](medicine/README.de.md) · [हिन्दी](medicine/README.hi.md) · [日本語](medicine/README.ja.md) · [한국어](medicine/README.ko.md) · [Português](medicine/README.pt.md) · [Español](medicine/README.es.md)
 
 - [English protocol page](medicine/README.md)
 - [20-part QR distribution](medicine-qr.md)
