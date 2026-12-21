@@ -49,8 +49,15 @@
     },
     {
       "id": "science",
-      "title": "Sciences / علوم",
-      "file": "science.md"
+      "title": "Basic Sciences / علوم پایه",
+      "file": "science.md",
+      "version": "3.1",
+      "json_file": "science.json",
+      "integrity_sha256": "cbb0f42465ca080b2eac07a308ae97bec15f8d610c7de68c27e3cda681694dcf",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Basic Sciences protocol JSON supplied by the repository owner."
     },
     {
       "id": "mathematics",
@@ -59,8 +66,15 @@
     },
     {
       "id": "cybersecurity",
-      "title": "Cybersecurity / امنیت سایبری",
-      "file": "cybersecurity.md"
+      "title": "Defensive Cybersecurity / امنیت سایبری دفاعی",
+      "file": "cybersecurity.md",
+      "version": "3.1",
+      "json_file": "cybersecurity.json",
+      "integrity_sha256": "7c38eb531b7dba9c6d49a27164f3456f249e6b63c4682207683ea18f6783fbb5",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Defensive Cybersecurity protocol JSON supplied by the repository owner."
     },
     {
       "id": "philosophy",
@@ -79,13 +93,27 @@
     },
     {
       "id": "education",
-      "title": "Education / آموزش",
-      "file": "education.md"
+      "title": "Education and Learning / آموزش و یادگیری",
+      "file": "education.md",
+      "version": "2.1",
+      "json_file": "education.json",
+      "integrity_sha256": "c994084305bb1bbfb8f140904dc7e4ca9c02b7c14d13e39ee015dfddb100731e",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Education and Learning protocol JSON supplied by the repository owner."
     },
     {
       "id": "business",
-      "title": "Business / کسب‌وکار",
-      "file": "business.md"
+      "title": "Business and Strategy / کسب‌وکار و راهبرد",
+      "file": "business.md",
+      "version": "2.1",
+      "json_file": "business.json",
+      "integrity_sha256": "597b592ce42febdb3985d2186fb6652538063528ab7414c096a7a2bcde9aa3c3",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Business and Strategy protocol JSON supplied by the repository owner."
     },
     {
       "id": "public-health",
@@ -114,6 +142,6 @@
     }
   ],
   "status": "partially_populated",
-  "note": "Domain protocol files are intentionally empty placeholders until the owner supplies each protocol JSON.",
+  "note": "Domain protocol files remain placeholders until the owner supplies their protocol JSON; populated protocols are listed with integrity hashes.",
   "last_updated": "2026-12-21"
 }

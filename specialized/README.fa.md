@@ -2,7 +2,7 @@
 
 **زبان:** فارسی · [English / انگلیسی](README.md)
 
-این پوشه لایه‌های تخصصی سازگار با پروتکل عمومی `mrn.tehrani.mother v5.2` را نگه می‌دارد. برخی حوزه‌ها هنوز جای‌نگهدار هستند، اما پروتکل روان‌پزشکی و روان‌شناسی اکنون با JSON ارسالی مالک مخزن تکمیل شده است. هر لایه فقط احتیاط، زمینه و جزئیات حوزهٔ خود را اضافه می‌کند و نمی‌تواند قواعد سطح بالاتر دربارهٔ ایمنی، صداقت، حریم خصوصی، مجوزدهی یا سیاست‌های سامانه را تضعیف کند.
+این پوشه لایه‌های تخصصی سازگار با پروتکل عمومی `mrn.tehrani.mother v5.2` را نگه می‌دارد. برخی حوزه‌ها هنوز جای‌نگهدار هستند، اما پروتکل‌های روان‌پزشکی و روان‌شناسی، علوم پایه، کسب‌وکار و راهبرد، امنیت سایبری دفاعی و آموزش و یادگیری اکنون با JSON ارسالی مالک مخزن تکمیل شده‌اند. هر لایه فقط احتیاط، زمینه و جزئیات حوزهٔ خود را اضافه می‌کند و نمی‌تواند قواعد سطح بالاتر دربارهٔ ایمنی، صداقت، حریم خصوصی، مجوزدهی یا سیاست‌های سامانه را تضعیف کند.
 
 ## فهرست
 
@@ -13,14 +13,14 @@
 - [`engineering.md`] — Engineering / مهندسی
 - [`finance.md`] — Finance / مالی
 - [`psychology.md`](psychology.md) — Psychology and Mental Health / روان‌پزشکی و روان‌شناسی — [JSON](psychology.json)
-- [`science.md`] — Sciences / علوم
+- [`science.md`](science.md) — Basic Sciences / علوم پایه — [JSON](science.json)
 - [`mathematics.md`] — Mathematics / ریاضیات
-- [`cybersecurity.md`] — Cybersecurity / امنیت سایبری
+- [`cybersecurity.md`](cybersecurity.md) — Defensive Cybersecurity / امنیت سایبری دفاعی — [JSON](cybersecurity.json)
 - [`philosophy.md`] — Philosophy / فلسفه
 - [`history.md`] — History / تاریخ
 - [`political-science.md`] — Political Science / علوم سیاسی
-- [`education.md`] — Education / آموزش
-- [`business.md`] — Business / کسب‌وکار
+- [`education.md`](education.md) — Education and Learning / آموزش و یادگیری — [JSON](education.json)
+- [`business.md`](business.md) — Business and Strategy / کسب‌وکار و راهبرد — [JSON](business.json)
 - [`public-health.md`] — Public Health / بهداشت عمومی
 - [`environment.md`] — Environment / محیط‌زیست
 - [`religion.md`] — Religion / دین

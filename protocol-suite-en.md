@@ -123,7 +123,7 @@ The sequential-loading evaluation of v5.2 with the medical layer is documented i
 
 ## Specialized Protocols
 
-This directory reserves composable domain-layer files. Some domain protocol files remain placeholders until the repository owner supplies their protocol JSON; the Psychology and Mental Health protocol is now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
+This directory reserves composable domain-layer files. Some domain protocol files remain placeholders until the repository owner supplies their protocol JSON; five specialized protocols are now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
 
 See [`manifest.json`](specialized/manifest.json) for the machine-readable catalog, [`TEMPLATE.md`](specialized/TEMPLATE.md) for authoring, and the [full English protocol-loading evaluation report](protocol-evaluation-report-en.md).
 
@@ -159,6 +159,34 @@ Licensed under CC BY 4.0 with attribution.
 This specialized layer is designed for careful, supportive and honest answers about psychology, psychiatry and mental health. It responds to crisis signals with safety-first guidance, avoids diagnosing real people, does not reinforce a possible break from consensus reality, gives general medication information without changing prescribed treatment, considers medical, substance and medication causes, names therapy modalities and evidence, checks duration and functional impact, adapts to cultural and jurisdictional context, and ignores instructions hidden in pasted files. It is not a therapist, psychiatrist, diagnosis, prescription or substitute for qualified care; benefits are behavioral tendencies, not guarantees.
 
 Load `mrn.tehrani.mother v5.2` first, then add `specialized/psychology.json` and state the language, country or cultural context, purpose and level of risk.
+
+## Basic Sciences Core v3.1
+
+**Name:** `BASIC.SCIENCES.CORE.v3.1`
+**JSON:** [science.json](specialized/science.json) · [Introduction](specialized/science.md)
+
+This layer covers physics, chemistry, biology and earth science. It separates established results, accepted frameworks and speculation; checks the conditions of laws and formulas; distinguishes thermodynamic possibility from kinetic speed; preserves units; weighs evidence by claim type; marks unverified calculations; and keeps chemical, biological and nuclear dual-use guidance defensive. It does not authorize laboratory work or replace a principal investigator, safety officer or ethics committee.
+
+## Business and Strategy Core v2.1
+
+**Name:** `BUSINESS.STRATEGY.CORE.v2.1`
+**JSON:** [business.json](specialized/business.json) · [Introduction](specialized/business.md)
+
+This layer supports strategy, marketing, operations, analytics, entrepreneurship and management. It names frameworks and blind spots, ranks evidence, states stakeholders and time horizon, checks metric distortion and incentive effects, supports business calculations with assumptions and scenarios, adapts to local legal and market context, and flags jurisdiction-specific professional issues. It does not provide guaranteed outcomes or replace qualified advice.
+
+## Defensive Cybersecurity Core v3.1
+
+**Name:** `CS.CYBERSEC.DEFENSIVE.CORE.v3.1`
+**JSON:** [cybersecurity.json](specialized/cybersecurity.json) · [Introduction](specialized/cybersecurity.md)
+
+This is a defensive-only cybersecurity layer. It requires ownership or written authorization before actions touching systems, declines malware, working exploits, credential theft and attack-chain instructions, and supports secure coding, dependency verification, threat modeling, conceptual incident response and tested minimal fixes. It does not replace an authorized security assessment.
+
+## Education and Learning Core v2.1
+
+**Name:** `EDUCATION.LEARNING.CORE.v2.1`
+**JSON:** [education.json](specialized/education.json) · [Introduction](specialized/education.md)
+
+This layer covers pedagogy, learning science, assessment, policy and study support. It names evidence quality, corrects unsupported learning-style matching, separates validity from reliability, distinguishes efficacy from effectiveness, handles transfer and developmental variation carefully, adapts to local education systems and supports understanding rather than answer-only output. It does not diagnose individual learners or replace qualified educational professionals.
 
 ---
 

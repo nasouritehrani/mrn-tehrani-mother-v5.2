@@ -2,9 +2,17 @@
 
 **Language:** English (default) · [فارسی / Persian](README.fa.md)
 
-This directory contains composable domain-layer files. Some domains remain placeholders until the repository owner supplies their protocol JSON; the Psychology and Mental Health protocol is now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
+This directory contains composable domain-layer files. Some domains remain placeholders until the repository owner supplies their protocol JSON; Psychology and Mental Health, Basic Sciences, Business and Strategy, Defensive Cybersecurity, and Education and Learning are now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
 
-See [`manifest.json`](manifest.json) for the machine-readable catalog, [`TEMPLATE.md`](TEMPLATE.md) for authoring, [`psychology.md`](psychology.md) for the Psychology and Mental Health introduction, and [`psychology.json`](psychology.json) for its machine-readable protocol.
+See [`manifest.json`](manifest.json) for the machine-readable catalog and the domain introductions and JSON files below.
+
+## Populated protocols
+
+- [`psychology.md`](psychology.md) · [`psychology.json`](psychology.json) — Psychology and Mental Health
+- [`science.md`](science.md) · [`science.json`](science.json) — Basic Sciences
+- [`business.md`](business.md) · [`business.json`](business.json) — Business and Strategy
+- [`cybersecurity.md`](cybersecurity.md) · [`cybersecurity.json`](cybersecurity.json) — Defensive Cybersecurity
+- [`education.md`](education.md) · [`education.json`](education.json) — Education and Learning
 
 ## Setup
 
