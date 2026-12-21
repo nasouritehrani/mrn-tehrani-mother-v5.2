@@ -108,8 +108,16 @@
     },
     {
       "id": "philosophy",
-      "title": "Philosophy / فلسفه",
-      "file": "philosophy.md"
+      "title": "Philosophy and Ethics / فلسفه و اخلاق",
+      "file": "philosophy.md",
+      "version": "3.1",
+      "json_file": "philosophy.json",
+      "integrity_sha256": "554e9dca00a45c275fe026c66ac98ecd98b4aa93c659c022ca435a4208897f97",
+      "integrity_sha256_prefix": "554e9dca",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     },
     {
       "id": "history",

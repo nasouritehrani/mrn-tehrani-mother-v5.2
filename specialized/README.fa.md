@@ -41,6 +41,10 @@
 - [`religion.md`](religion.md) · [`religion.json`](religion.json) — Religion and Comparative Studies Core v2.1 / دین و مطالعات تطبیقی
 - [`veterinary.md`](veterinary.md) · [`veterinary.json`](veterinary.json) — Veterinary and Animal Health Core v2.1 / دامپزشکی و سلامت حیوانات
 
+## پروتکل تازه تکمیل‌شده
+
+- [`philosophy.md`](philosophy.md) · [`philosophy.json`](philosophy.json) — Philosophy and Ethics Core v3.1 / فلسفه و اخلاق
+
 ## روش استفاده
 
 ۱. ابتدا `mrn.tehrani.mother v5.2` را در یک گفت‌وگوی تازه بارگذاری کنید.

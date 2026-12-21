@@ -267,6 +267,13 @@ This neutral and scholarly layer separates metaphysical, empirical or historical
 
 This safety-focused layer respects species differences, never scales a human or another species' dose by weight alone, directs urgent distress or poisoning to veterinary care, accounts for examination limits, extra-label evidence, One Health and animal welfare, and checks local approvals and recalls.
 
+## Philosophy and Ethics Core v3.1
+
+**Name:** `PHILOSOPHY.ETHICS.CORE.v3.1`
+**JSON:** [philosophy.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/philosophy.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/philosophy.md)
+
+This layer classifies questions as empirical, conceptual, near-consensus normative, contested normative or open metaethical; reconstructs arguments; distinguishes validity from soundness; gives the strongest good-faith case for positions and their objections; and treats thought experiments as intuition tests rather than predictions. It separates fact, value and metaphysical disagreement, respects local traditions, avoids invented quotations and does not replace professional ethics or legal counsel.
+
 ## Clinical Medicine Core v7
 
 **Version:** 7
