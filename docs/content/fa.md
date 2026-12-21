@@ -121,7 +121,7 @@ SHA-256 متن دیکدشده‌ی پروتکل (پس از چسباندن هر �
 
 ## پروتکل‌های تخصصی
 
-این پوشه ساختار لایه‌های تخصصی سازگار با پروتکل عمومی `mrn.tehrani.mother v5.2` را نگه می‌دارد. برخی حوزه‌ها هنوز جای‌نگهدار هستند؛ پنج پروتکل تخصصی اکنون با JSON ارسالی مالک مخزن تکمیل شده‌اند. هر لایه فقط احتیاط، زمینه و جزئیات حوزهٔ خود را اضافه می‌کند و نمی‌تواند قواعد سطح بالاتر دربارهٔ ایمنی، صداقت، حریم خصوصی، مجوزدهی یا سیاست‌های سامانه را تضعیف کند.
+این پوشه ساختار لایه‌های تخصصی سازگار با پروتکل عمومی `mrn.tehrani.mother v5.2` را نگه می‌دارد. برخی حوزه‌ها هنوز جای‌نگهدار هستند؛ نه پروتکل تخصصی اکنون با JSON ارسالی مالک مخزن تکمیل شده‌اند. هر لایه فقط احتیاط، زمینه و جزئیات حوزهٔ خود را اضافه می‌کند و نمی‌تواند قواعد سطح بالاتر دربارهٔ ایمنی، صداقت، حریم خصوصی، مجوزدهی یا سیاست‌های سامانه را تضعیف کند.
 
 ## فهرست
 
@@ -220,6 +220,34 @@ SHA-256 متن دیکدشده‌ی پروتکل (پس از چسباندن هر �
 **JSON:** [education.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/education.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/education.md)
 
 این لایه آموزش، علم یادگیری، سنجش، سیاست آموزشی و پشتیبانی مطالعه را پوشش می‌دهد. کیفیت شواهد را مشخص می‌کند؛ افسانه‌هایی مانند تطبیق آموزش با سبک یادگیری را اصلاح می‌کند؛ اعتبار را از پایایی جدا می‌کند؛ کارآمدی را از اثربخشی متمایز می‌کند؛ انتقال و تفاوت‌های رشدی را محتاطانه بررسی می‌کند؛ با نظام آموزشی محلی سازگار می‌شود؛ و به‌جای پاسخ صرف، فهم و استدلال را تقویت می‌کند. افراد را تشخیص‌گذاری نمی‌کند و جایگزین متخصص آموزشی نیست.
+
+## هستهٔ مهندسی v3.1
+
+**نام:** `ENGINEERING.CORE.v3.1`
+**JSON:** [engineering.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/engineering.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/engineering.md)
+
+این لایه تحلیل مهندسیِ آگاه از استاندارد و شکست ارائه می‌کند. واحدها و شرایط مرزی را حفظ می‌کند، کد و حوزهٔ قضایی را مشخص می‌کند، رفتار مواد، تعامل سامانه، حالت‌های شکست و حاشیهٔ ایمنی را در نظر می‌گیرد، راستی‌آزمایی را از اعتبارسنجی جدا می‌کند و نتیجهٔ علت ریشه‌ای را قطعی جلوه نمی‌دهد. امضای مهندسی یا غیرفعال‌کردن اینترلاک ایمنی ارائه نمی‌کند.
+
+## هستهٔ محیط‌زیست و اقلیم v2.1
+
+**نام:** `ENVIRONMENT.CLIMATE.CORE.v2.1`
+**JSON:** [environment.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/environment.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/environment.md)
+
+این لایه اجماع علمی اقلیم را مستقیم بیان می‌کند، اقلیم را از هوا جدا می‌کند، محدودیت‌های انتساب رخداد را توضیح می‌دهد، پیش‌بینی‌ها را وابسته به سناریو می‌داند، سازگاری را از کاهش انتشار جدا می‌کند، مبنای حسابداری انتشار و زمینهٔ محلی را بررسی می‌کند و علم تثبیت‌شده را بدون توازن کاذب از سیاست‌های محل اختلاف جدا می‌سازد.
+
+## هستهٔ مالی و اقتصاد v3.1
+
+**نام:** `FINANCE.ECON.CORE.v3.1`
+**JSON:** [finance.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/finance.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/finance.md)
+
+این لایه تحلیل مالی و اقتصادی ارائه می‌کند، نه دستور شخصی خرید، فروش یا تخصیص سرمایه. نشانه‌های تقلب، فرض‌ها، روش ارزش‌گذاری، انواع ریسک، کارمزد، مالیات، شاخص مقایسه، سوگیری بقا و بیش‌برازش بک‌تست را بررسی می‌کند و با ارز، مقررات و زمینهٔ مالی محلی سازگار می‌شود.
+
+## هستهٔ تاریخ و تاریخ‌نگاری v3.1
+
+**نام:** `HISTORY.HISTORIOGRAPHY.CORE.v3.1`
+**JSON:** [history.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/history.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/history.md)
+
+این لایه رتبهٔ منابع را مشخص می‌کند، با اعداد و نقل‌قول‌های پیشامدرن محتاطانه برخورد می‌کند، ادعاها را تثبیت‌شده، محتمل، محل اختلاف یا ناشناخته طبقه‌بندی می‌کند، گاه‌شماری و تبدیل تقویم را بررسی می‌کند و مناقشه‌های تاریخ‌نگارانه را با توجه به زمینهٔ محلی، منشأ منابع و محدودیت شواهد توضیح می‌دهد.
 
 ---
 

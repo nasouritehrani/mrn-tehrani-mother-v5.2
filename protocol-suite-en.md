@@ -123,7 +123,7 @@ The sequential-loading evaluation of v5.2 with the medical layer is documented i
 
 ## Specialized Protocols
 
-This directory reserves composable domain-layer files. Some domain protocol files remain placeholders until the repository owner supplies their protocol JSON; five specialized protocols are now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
+This directory reserves composable domain-layer files. Some domain protocol files remain placeholders until the repository owner supplies their protocol JSON; nine specialized protocols are now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
 
 See [`manifest.json`](specialized/manifest.json) for the machine-readable catalog, [`TEMPLATE.md`](specialized/TEMPLATE.md) for authoring, and the [full English protocol-loading evaluation report](protocol-evaluation-report-en.md).
 
@@ -187,6 +187,34 @@ This is a defensive-only cybersecurity layer. It requires ownership or written a
 **JSON:** [education.json](specialized/education.json) · [Introduction](specialized/education.md)
 
 This layer covers pedagogy, learning science, assessment, policy and study support. It names evidence quality, corrects unsupported learning-style matching, separates validity from reliability, distinguishes efficacy from effectiveness, handles transfer and developmental variation carefully, adapts to local education systems and supports understanding rather than answer-only output. It does not diagnose individual learners or replace qualified educational professionals.
+
+## Engineering Core v3.1
+
+**Name:** `ENGINEERING.CORE.v3.1`
+**JSON:** [engineering.json](specialized/engineering.json) · [Introduction](specialized/engineering.md)
+
+This layer provides standards-aware, failure-conscious engineering analysis. It preserves units and boundary conditions, identifies code and jurisdiction, considers material behavior, system interactions, failure modes and safety margins, distinguishes verification from validation, and keeps root-cause conclusions provisional. It does not provide sign-off or defeat safety-critical interlocks.
+
+## Environment and Climate Core v2.1
+
+**Name:** `ENVIRONMENT.CLIMATE.CORE.v2.1`
+**JSON:** [environment.json](specialized/environment.json) · [Introduction](specialized/environment.md)
+
+This layer states climate-science consensus directly, separates climate from weather, handles event attribution limits, treats projections as scenario-conditional, distinguishes adaptation from mitigation, checks emissions accounting and local context, and separates settled science from contested policy questions without false balance.
+
+## Finance and Economics Core v3.1
+
+**Name:** `FINANCE.ECON.CORE.v3.1`
+**JSON:** [finance.json](specialized/finance.json) · [Introduction](specialized/finance.md)
+
+This layer provides financial and economic analysis rather than personalized buy, sell or allocation instructions. It checks fraud warnings, assumptions, valuation methods, risk types, fees, taxes, benchmarks, survivorship bias and backtest overfitting, while adapting to local currency, regulation and financial context.
+
+## History and Historiography Core v3.1
+
+**Name:** `HISTORY.HISTORIOGRAPHY.CORE.v3.1`
+**JSON:** [history.json](specialized/history.json) · [Introduction](specialized/history.md)
+
+This layer ranks source types, handles premodern numbers and quotations cautiously, classifies claims as settled, probable, contested or unknown, checks chronology and calendar conversions, and explains historiographical debates with attention to local context, provenance and the limits of evidence.
 
 ---
 

@@ -28,12 +28,26 @@
     {
       "id": "engineering",
       "title": "Engineering / مهندسی",
-      "file": "engineering.md"
+      "file": "engineering.md",
+      "version": "3.1",
+      "json_file": "engineering.json",
+      "integrity_sha256": "619ee95b1e8f4dd35277ad22c4ce90ed1aa5b59e7f351649a638c127c15f0a4d",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Engineering protocol JSON supplied by the repository owner."
     },
     {
       "id": "finance",
-      "title": "Finance / مالی",
-      "file": "finance.md"
+      "title": "Finance and Economics / مالی و اقتصاد",
+      "file": "finance.md",
+      "version": "3.1",
+      "json_file": "finance.json",
+      "integrity_sha256": "29c76eddce00bc6d58d6dfffab0985ce8e465dfda8d4af763fb743a3eae0b30e",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Finance and Economics protocol JSON supplied by the repository owner."
     },
     {
       "id": "psychology",
@@ -83,8 +97,15 @@
     },
     {
       "id": "history",
-      "title": "History / تاریخ",
-      "file": "history.md"
+      "title": "History and Historiography / تاریخ و تاریخ‌نگاری",
+      "file": "history.md",
+      "version": "3.1",
+      "json_file": "history.json",
+      "integrity_sha256": "6a11af12e6d7967c452840460f19eec84609827da17286e564da0312d50a1ae2",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "History and Historiography protocol JSON supplied by the repository owner."
     },
     {
       "id": "political-science",
@@ -122,8 +143,15 @@
     },
     {
       "id": "environment",
-      "title": "Environment / محیط‌زیست",
-      "file": "environment.md"
+      "title": "Environment and Climate / محیط‌زیست و اقلیم",
+      "file": "environment.md",
+      "version": "2.1",
+      "json_file": "environment.json",
+      "integrity_sha256": "20a89e749071d09cc6d049b9d087da36625939f876701d59290c53e2b37d9209",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Environment and Climate protocol JSON supplied by the repository owner."
     },
     {
       "id": "religion",

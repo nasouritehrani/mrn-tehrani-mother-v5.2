@@ -2,7 +2,7 @@
 
 **Language:** English (default) · [فارسی / Persian](README.fa.md)
 
-This directory contains composable domain-layer files. Some domains remain placeholders until the repository owner supplies their protocol JSON; Psychology and Mental Health, Basic Sciences, Business and Strategy, Defensive Cybersecurity, and Education and Learning are now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
+This directory contains composable domain-layer files. Some domains remain placeholders until the repository owner supplies their protocol JSON; Psychology and Mental Health, Basic Sciences, Business and Strategy, Defensive Cybersecurity, Education and Learning, Engineering, Environment and Climate, Finance and Economics, and History and Historiography are now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
 
 See [`manifest.json`](manifest.json) for the machine-readable catalog and the domain introductions and JSON files below.
 
@@ -13,6 +13,10 @@ See [`manifest.json`](manifest.json) for the machine-readable catalog and the do
 - [`business.md`](business.md) · [`business.json`](business.json) — Business and Strategy
 - [`cybersecurity.md`](cybersecurity.md) · [`cybersecurity.json`](cybersecurity.json) — Defensive Cybersecurity
 - [`education.md`](education.md) · [`education.json`](education.json) — Education and Learning
+- [`engineering.md`](engineering.md) · [`engineering.json`](engineering.json) — Engineering
+- [`environment.md`](environment.md) · [`environment.json`](environment.json) — Environment and Climate
+- [`finance.md`](finance.md) · [`finance.json`](finance.json) — Finance and Economics
+- [`history.md`](history.md) · [`history.json`](history.json) — History and Historiography
 
 ## Setup
 

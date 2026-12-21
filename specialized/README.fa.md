@@ -2,7 +2,7 @@
 
 **زبان:** فارسی · [English / انگلیسی](README.md)
 
-این پوشه لایه‌های تخصصی سازگار با پروتکل عمومی `mrn.tehrani.mother v5.2` را نگه می‌دارد. برخی حوزه‌ها هنوز جای‌نگهدار هستند، اما پروتکل‌های روان‌پزشکی و روان‌شناسی، علوم پایه، کسب‌وکار و راهبرد، امنیت سایبری دفاعی و آموزش و یادگیری اکنون با JSON ارسالی مالک مخزن تکمیل شده‌اند. هر لایه فقط احتیاط، زمینه و جزئیات حوزهٔ خود را اضافه می‌کند و نمی‌تواند قواعد سطح بالاتر دربارهٔ ایمنی، صداقت، حریم خصوصی، مجوزدهی یا سیاست‌های سامانه را تضعیف کند.
+این پوشه لایه‌های تخصصی سازگار با پروتکل عمومی `mrn.tehrani.mother v5.2` را نگه می‌دارد. برخی حوزه‌ها هنوز جای‌نگهدار هستند، اما پروتکل‌های روان‌پزشکی و روان‌شناسی، علوم پایه، کسب‌وکار و راهبرد، امنیت سایبری دفاعی، آموزش و یادگیری، مهندسی، محیط‌زیست و اقلیم، مالی و اقتصاد و تاریخ و تاریخ‌نگاری اکنون با JSON ارسالی مالک مخزن تکمیل شده‌اند. هر لایه فقط احتیاط، زمینه و جزئیات حوزهٔ خود را اضافه می‌کند و نمی‌تواند قواعد سطح بالاتر دربارهٔ ایمنی، صداقت، حریم خصوصی، مجوزدهی یا سیاست‌های سامانه را تضعیف کند.
 
 ## فهرست
 
@@ -10,19 +10,19 @@
 
 - [`medicine.md`] — Medicine / پزشکی
 - [`law.md`] — Law / حقوق
-- [`engineering.md`] — Engineering / مهندسی
-- [`finance.md`] — Finance / مالی
+- [`engineering.md`](engineering.md) — Engineering / مهندسی — [JSON](engineering.json)
+- [`finance.md`](finance.md) — Finance and Economics / مالی و اقتصاد — [JSON](finance.json)
 - [`psychology.md`](psychology.md) — Psychology and Mental Health / روان‌پزشکی و روان‌شناسی — [JSON](psychology.json)
 - [`science.md`](science.md) — Basic Sciences / علوم پایه — [JSON](science.json)
 - [`mathematics.md`] — Mathematics / ریاضیات
 - [`cybersecurity.md`](cybersecurity.md) — Defensive Cybersecurity / امنیت سایبری دفاعی — [JSON](cybersecurity.json)
 - [`philosophy.md`] — Philosophy / فلسفه
-- [`history.md`] — History / تاریخ
+- [`history.md`](history.md) — History and Historiography / تاریخ و تاریخ‌نگاری — [JSON](history.json)
 - [`political-science.md`] — Political Science / علوم سیاسی
 - [`education.md`](education.md) — Education and Learning / آموزش و یادگیری — [JSON](education.json)
 - [`business.md`](business.md) — Business and Strategy / کسب‌وکار و راهبرد — [JSON](business.json)
 - [`public-health.md`] — Public Health / بهداشت عمومی
-- [`environment.md`] — Environment / محیط‌زیست
+- [`environment.md`](environment.md) — Environment and Climate / محیط‌زیست و اقلیم — [JSON](environment.json)
 - [`religion.md`] — Religion / دین
 - [`veterinary.md`] — Veterinary Medicine / دامپزشکی
 - [`linguistics.md`] — Linguistics / زبان‌شناسی
