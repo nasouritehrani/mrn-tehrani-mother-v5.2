@@ -162,8 +162,16 @@
     },
     {
       "id": "public-health",
-      "title": "Public Health / بهداشت عمومی",
-      "file": "public-health.md"
+      "title": "Public Health and Epidemiology / بهداشت عمومی و همه‌گیرشناسی",
+      "file": "public-health.md",
+      "version": "2.1",
+      "json_file": "public-health.json",
+      "integrity_sha256": "c877ad80d5547047f274c9337b0de41d2c153f21d2f53922ce9a6942a529613f",
+      "integrity_sha256_prefix": "c877ad80",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     },
     {
       "id": "environment",
@@ -179,13 +187,29 @@
     },
     {
       "id": "religion",
-      "title": "Religion / دین",
-      "file": "religion.md"
+      "title": "Religion and Comparative Studies / دین و مطالعات تطبیقی",
+      "file": "religion.md",
+      "version": "2.1",
+      "json_file": "religion.json",
+      "integrity_sha256": "4e856ed5f5805593f03caa02e803d5dcf31fcd0106c4084aa229e3e75b2ba022",
+      "integrity_sha256_prefix": "4e856ed5",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     },
     {
       "id": "veterinary",
-      "title": "Veterinary Medicine / دامپزشکی",
-      "file": "veterinary.md"
+      "title": "Veterinary and Animal Health / دامپزشکی و سلامت حیوانات",
+      "file": "veterinary.md",
+      "version": "2.1",
+      "json_file": "veterinary.json",
+      "integrity_sha256": "94a2b8cdc4fd86580379a5abef82d1f2bb15ddf686783de9936f066c02352b94",
+      "integrity_sha256_prefix": "94a2b8cd",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     },
     {
       "id": "linguistics",

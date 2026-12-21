@@ -25,6 +25,13 @@ See [`manifest.json`](manifest.json) for the machine-readable catalog and the do
 - [`mathematics.md`](mathematics.md) · [`mathematics.json`](mathematics.json) — Mathematics and Logic Core v3.1
 - [`political-science.md`](political-science.md) · [`political-science.json`](political-science.json) — Political Science and International Relations Core v3.1
 
+## Newly populated protocols (this batch)
+
+- [`psychology.md`](psychology.md) · [`psychology.json`](psychology.json) — Psychology and Mental Health Core v3.1
+- [`public-health.md`](public-health.md) · [`public-health.json`](public-health.json) — Public Health and Epidemiology Core v2.1
+- [`religion.md`](religion.md) · [`religion.json`](religion.json) — Religion and Comparative Studies Core v2.1
+- [`veterinary.md`](veterinary.md) · [`veterinary.json`](veterinary.json) — Veterinary and Animal Health Core v2.1
+
 ## Setup
 
 1. Load `mrn.tehrani.mother v5.2` first in a fresh conversation.

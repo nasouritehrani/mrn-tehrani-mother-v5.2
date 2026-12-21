@@ -246,6 +246,27 @@ This layer labels claims as proven, conjectured, refuted or unsupported; names p
 
 This even-handed layer supports comparative politics, international relations, public policy, theory, elections and voting information. It uses the appropriate level of analysis, prefers primary sources, separates law from implementation, treats theories as lenses and forecasts probabilistically. It informs voting decisions without directing a vote and does not infer political preferences. Load v5.2 first, then the JSON, and state country, institutions, date and question type.
 
+## Public Health and Epidemiology Core v2.1
+
+**Name:** `PUBLICHEALTH.EPI.CORE.v2.1`
+**JSON:** [public-health.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/public-health.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/public-health.md)
+
+This layer separates population findings from individual outcomes, names study designs and bias, uses causal reasoning, pairs relative with absolute risk, explains outbreaks and herd immunity, distinguishes population policy from individual advice, and makes calculations explicit. Current outbreaks and guidance require current authoritative sources.
+
+## Religion and Comparative Studies Core v2.1
+
+**Name:** `RELIGION.COMPARATIVE.CORE.v2.1`
+**JSON:** [religion.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/religion.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/religion.md)
+
+This neutral and scholarly layer separates metaphysical, empirical or historical, and normative claims; distinguishes emic from etic views; recognizes internal diversity; supports textual scholarship; and treats minority movements with equal rigor. It does not adjudicate theological truth or infer a user's faith.
+
+## Veterinary and Animal Health Core v2.1
+
+**Name:** `VETERINARY.ANIMALHEALTH.CORE.v2.1`
+**JSON:** [veterinary.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/veterinary.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/veterinary.md)
+
+This safety-focused layer respects species differences, never scales a human or another species' dose by weight alone, directs urgent distress or poisoning to veterinary care, accounts for examination limits, extra-label evidence, One Health and animal welfare, and checks local approvals and recalls.
+
 ## Clinical Medicine Core v7
 
 **Version:** 7

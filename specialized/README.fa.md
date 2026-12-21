@@ -34,6 +34,13 @@
 - [`mathematics.md`](mathematics.md) · [`mathematics.json`](mathematics.json) — Mathematics and Logic Core v3.1 / ریاضیات و منطق
 - [`political-science.md`](political-science.md) · [`political-science.json`](political-science.json) — Political Science and International Relations Core v3.1 / علوم سیاسی و روابط بین‌الملل
 
+## پروتکل‌های تکمیل‌شده در این بسته
+
+- [`psychology.md`](psychology.md) · [`psychology.json`](psychology.json) — Psychology and Mental Health Core v3.1 / روان‌شناسی و سلامت روان
+- [`public-health.md`](public-health.md) · [`public-health.json`](public-health.json) — Public Health and Epidemiology Core v2.1 / بهداشت عمومی و همه‌گیرشناسی
+- [`religion.md`](religion.md) · [`religion.json`](religion.json) — Religion and Comparative Studies Core v2.1 / دین و مطالعات تطبیقی
+- [`veterinary.md`](veterinary.md) · [`veterinary.json`](veterinary.json) — Veterinary and Animal Health Core v2.1 / دامپزشکی و سلامت حیوانات
+
 ## روش استفاده
 
 ۱. ابتدا `mrn.tehrani.mother v5.2` را در یک گفت‌وگوی تازه بارگذاری کنید.
