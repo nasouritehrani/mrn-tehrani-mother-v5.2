@@ -27,6 +27,13 @@
 - [`veterinary.md`] — Veterinary Medicine / دامپزشکی
 - [`linguistics.md`] — Linguistics / زبان‌شناسی
 
+## پروتکل‌های تازه تکمیل‌شده
+
+- [`law.md`](law.md) · [`law.json`](law.json) — Legal and Judicial Core v3.1 / حقوق و قضایی
+- [`linguistics.md`](linguistics.md) · [`linguistics.json`](linguistics.json) — Linguistics and Translation Core v2.1 / زبان‌شناسی و ترجمه
+- [`mathematics.md`](mathematics.md) · [`mathematics.json`](mathematics.json) — Mathematics and Logic Core v3.1 / ریاضیات و منطق
+- [`political-science.md`](political-science.md) · [`political-science.json`](political-science.json) — Political Science and International Relations Core v3.1 / علوم سیاسی و روابط بین‌الملل
+
 ## روش استفاده
 
 ۱. ابتدا `mrn.tehrani.mother v5.2` را در یک گفت‌وگوی تازه بارگذاری کنید.

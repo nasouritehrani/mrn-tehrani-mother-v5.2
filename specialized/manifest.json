@@ -23,7 +23,15 @@
     {
       "id": "law",
       "title": "Law / حقوق",
-      "file": "law.md"
+      "file": "law.md",
+      "version": "3.1",
+      "json_file": "law.json",
+      "integrity_sha256": "49d2a96af287dab328fbe7dafe599afdcfe3fed99ada4320aca799240e67545e",
+      "integrity_sha256_prefix": "49d2a96a",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     },
     {
       "id": "engineering",
@@ -75,8 +83,16 @@
     },
     {
       "id": "mathematics",
-      "title": "Mathematics / ریاضیات",
-      "file": "mathematics.md"
+      "title": "Mathematics and Logic / ریاضیات و منطق",
+      "file": "mathematics.md",
+      "version": "3.1",
+      "json_file": "mathematics.json",
+      "integrity_sha256": "7c59298245512cfad19dff054d1f02629ba78f4429ea4e7e90dc02473efeee4b",
+      "integrity_sha256_prefix": "7c592982",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     },
     {
       "id": "cybersecurity",
@@ -109,8 +125,16 @@
     },
     {
       "id": "political-science",
-      "title": "Political Science / علوم سیاسی",
-      "file": "political-science.md"
+      "title": "Political Science and International Relations / علوم سیاسی و روابط بین‌الملل",
+      "file": "political-science.md",
+      "version": "3.1",
+      "json_file": "political-science.json",
+      "integrity_sha256": "cee24462937a3f31ea5c21cd3faf36550bfe6e9e2f70c020d80aee5d5e2bbf7c",
+      "integrity_sha256_prefix": "cee24462",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     },
     {
       "id": "education",
@@ -165,8 +189,16 @@
     },
     {
       "id": "linguistics",
-      "title": "Linguistics / زبان‌شناسی",
-      "file": "linguistics.md"
+      "title": "Linguistics and Translation / زبان‌شناسی و ترجمه",
+      "file": "linguistics.md",
+      "version": "2.1",
+      "json_file": "linguistics.json",
+      "integrity_sha256": "7debfbe6445eb4830b1ff98b241dd620925da57b662aa6bc26099adef9bf8d6f",
+      "integrity_sha256_prefix": "7debfbe6",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     }
   ],
   "status": "partially_populated",

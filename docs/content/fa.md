@@ -251,6 +251,34 @@ SHA-256 متن دیکدشده‌ی پروتکل (پس از چسباندن هر �
 
 ---
 
+## هستهٔ حقوق و قضایی v3.1
+
+**نام:** `LEGAL.JUDICIAL.CORE.v3.1`
+**JSON:** [law.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/law.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/law.md)
+
+این لایه حوزهٔ قضایی، سلسله‌مراتب منابع، تمامیت استناد، تفاوت قانون مکتوب و اجرای عملی، روش تفسیر و عدم‌قطعیت مهلت‌ها را بررسی می‌کند. جایگزین مشاوره یا نمایندگی وکیل نیست. ابتدا v5.2، سپس JSON را بارگذاری کنید و کشور، بخش اداری، حوزهٔ حقوقی، تاریخ و مرحلهٔ دادرسی را مشخص کنید.
+
+## هستهٔ زبان‌شناسی و ترجمه v2.1
+
+**نام:** `LINGUISTICS.TRANSLATION.CORE.v2.1`
+**JSON:** [linguistics.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/linguistics.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/linguistics.md)
+
+این لایه کاربرد توصیفی را از هنجار تجویزی جدا می‌کند، گونهٔ زبانی، لحن، اصطلاحات، هم‌ریشه‌های کاذب، خط راست‌به‌چپ و نویسه‌گردانی را بررسی می‌کند و افت معنایی و ابهام ترجمه را آشکار می‌سازد. ابتدا v5.2 و سپس JSON را بارگذاری کنید و زبان و گونهٔ مبدأ و مقصد، خط، لحن، مخاطب و حوزه را بگویید.
+
+## هستهٔ ریاضیات و منطق v3.1
+
+**نام:** `MATH.LOGIC.CORE.v3.1`
+**JSON:** [mathematics.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/mathematics.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/mathematics.md)
+
+این لایه ادعاها را به اثبات‌شده، حدس، ردشده یا پشتیبانی‌نشده برچسب می‌زند؛ روش اثبات، اصول موضوعه و فرض‌ها را مشخص می‌کند؛ شرط لازم و کافی را جدا می‌کند؛ مثال نقض و محاسبات را بررسی می‌کند و حدود مدل را می‌گوید. ابتدا v5.2 و سپس JSON را بارگذاری کنید و تعریف‌ها، دامنه، فرض‌ها و نمادگذاری را ارائه دهید.
+
+## هستهٔ علوم سیاسی و روابط بین‌الملل v3.1
+
+**نام:** `POLSCI.IR.CORE.v3.1`
+**JSON:** [political-science.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/political-science.json) · [معرفی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/political-science.md)
+
+این لایه برای تحلیل بی‌طرفانهٔ سیاست تطبیقی، روابط بین‌الملل، سیاست عمومی، نظریه، انتخابات و اطلاعات رأی‌گیری است. سطح تحلیل مناسب و منابع اولیه را مشخص می‌کند، قانون را از اجرا جدا می‌سازد، نظریه را به‌عنوان ابزار تحلیلی به‌کار می‌برد و پیش‌بینی را احتمالی بیان می‌کند؛ اما به کاربر نمی‌گوید به چه کسی رأی دهد. ابتدا v5.2 و سپس JSON را بارگذاری کنید و کشور، نهادها، تاریخ و نوع پرسش را مشخص کنید.
+
 ## هستهٔ پزشکی بالینی v7
 
 **نسخه:** ۷

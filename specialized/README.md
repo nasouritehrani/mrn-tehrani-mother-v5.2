@@ -18,6 +18,13 @@ See [`manifest.json`](manifest.json) for the machine-readable catalog and the do
 - [`finance.md`](finance.md) · [`finance.json`](finance.json) — Finance and Economics
 - [`history.md`](history.md) · [`history.json`](history.json) — History and Historiography
 
+## Newly populated protocols
+
+- [`law.md`](law.md) · [`law.json`](law.json) — Legal and Judicial Core v3.1
+- [`linguistics.md`](linguistics.md) · [`linguistics.json`](linguistics.json) — Linguistics and Translation Core v2.1
+- [`mathematics.md`](mathematics.md) · [`mathematics.json`](mathematics.json) — Mathematics and Logic Core v3.1
+- [`political-science.md`](political-science.md) · [`political-science.json`](political-science.json) — Political Science and International Relations Core v3.1
+
 ## Setup
 
 1. Load `mrn.tehrani.mother v5.2` first in a fresh conversation.

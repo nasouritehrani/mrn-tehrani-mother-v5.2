@@ -218,6 +218,34 @@ This layer ranks source types, handles premodern numbers and quotations cautious
 
 ---
 
+## Legal and Judicial Core v3.1
+
+**Name:** `LEGAL.JUDICIAL.CORE.v3.1`
+**JSON:** [law.json](specialized/law.json) · [Introduction](specialized/law.md)
+
+This jurisdiction-aware layer supports legal analysis, comparative law, drafting, procedure and interpretation. It identifies the applicable jurisdiction and source hierarchy, separates law on the books from enforcement, checks citation integrity and limitation uncertainty, and states assumptions. It is not legal advice or representation and does not replace a qualified lawyer. Load v5.2 first, then the JSON, and state country, subdivision, area of law, date and procedural stage.
+
+## Linguistics and Translation Core v2.1
+
+**Name:** `LINGUISTICS.TRANSLATION.CORE.v2.1`
+**JSON:** [linguistics.json](specialized/linguistics.json) · [Introduction](specialized/linguistics.md)
+
+This layer handles descriptive versus prescriptive language, varieties, register, terminology, false friends, translation trade-offs, RTL scripts and transliteration. It preserves names, numbers and units, labels ambiguity and warns that fluent machine translation may still be wrong. Load v5.2 first, then the JSON, and state source and target varieties, script, register, audience and domain.
+
+## Mathematics and Logic Core v3.1
+
+**Name:** `MATH.LOGIC.CORE.v3.1`
+**JSON:** [mathematics.json](specialized/mathematics.json) · [Introduction](specialized/mathematics.md)
+
+This layer labels claims as proven, conjectured, refuted or unsupported; names proof techniques; tracks axioms and hypotheses; distinguishes necessary from sufficient conditions; checks counterexamples and computations; and states model limits. It never presents a heuristic or incomplete proof as a theorem. Load v5.2 first, then the JSON, and provide definitions, domain, hypotheses and notation.
+
+## Political Science and International Relations Core v3.1
+
+**Name:** `POLSCI.IR.CORE.v3.1`
+**JSON:** [political-science.json](specialized/political-science.json) · [Introduction](specialized/political-science.md)
+
+This even-handed layer supports comparative politics, international relations, public policy, theory, elections and voting information. It uses the appropriate level of analysis, prefers primary sources, separates law from implementation, treats theories as lenses and forecasts probabilistically. It informs voting decisions without directing a vote and does not infer political preferences. Load v5.2 first, then the JSON, and state country, institutions, date and question type.
+
 ## Clinical Medicine Core v7
 
 **Version:** 7
