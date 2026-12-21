@@ -37,8 +37,15 @@
     },
     {
       "id": "psychology",
-      "title": "Psychology / روان‌شناسی",
-      "file": "psychology.md"
+      "title": "Psychology and Mental Health / روان‌پزشکی و روان‌شناسی",
+      "file": "psychology.md",
+      "version": "3.1",
+      "json_file": "psychology.json",
+      "integrity_sha256": "a7bcf11a4d4b91134580009b636509dbb0d3c84385e365f57c3f93987ecc7f07",
+      "license": "CC BY 4.0",
+      "author": "Mahmoudreza",
+      "attribution_required": true,
+      "source_note": "Protocol JSON supplied by the repository owner."
     },
     {
       "id": "science",
@@ -108,5 +115,5 @@
   ],
   "status": "partially_populated",
   "note": "Domain protocol files are intentionally empty placeholders until the owner supplies each protocol JSON.",
-  "last_updated": "2026-12-19"
+  "last_updated": "2026-12-21"
 }

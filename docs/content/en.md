@@ -1,6 +1,6 @@
 # Complete English Protocol Suite
 
-**Language:** English (default) · [فارسی / Persian](#language-toggle)
+**Language:** English (default) · [فارسی / Persian](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/protocol-suite-fa.md)
 
 This single page combines the complete English text of the general protocol, the specialized-protocol catalog, the clinical medicine v7 protocol, and the behavioral evaluation report.
 
@@ -123,7 +123,7 @@ The sequential-loading evaluation of v5.2 with the medical layer is documented i
 
 ## Specialized Protocols
 
-This directory reserves composable domain-layer files. The 18 domain protocol files are intentionally empty placeholders until the repository owner supplies each protocol JSON. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
+This directory reserves composable domain-layer files. Some domain protocol files remain placeholders until the repository owner supplies their protocol JSON; the Psychology and Mental Health protocol is now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
 
 See [`manifest.json`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/manifest.json) for the machine-readable catalog, [`TEMPLATE.md`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/TEMPLATE.md) for authoring, and the [full English protocol-loading evaluation report](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/protocol-evaluation-report-en.md).
 
@@ -149,6 +149,16 @@ Licensed under CC BY 4.0 with attribution.
 ## Medicine protocol license
 
 `CLINICAL.MED.CORE.v7` is licensed under CC BY 4.0. Use and adaptation require credit to **Mahmoudreza**, a repository link, the license link, and an indication of changes. See [medicine.md](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/medicine.md).
+
+## Psychology and Mental Health Core v3.1
+
+**Name:** `PSYCH.MENTALHEALTH.CORE.v3.1`
+**Domain:** Psychology, psychiatry and mental-health education
+**JSON:** [psychology.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/psychology.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/psychology.md)
+
+This specialized layer is designed for careful, supportive and honest answers about psychology, psychiatry and mental health. It responds to crisis signals with safety-first guidance, avoids diagnosing real people, does not reinforce a possible break from consensus reality, gives general medication information without changing prescribed treatment, considers medical, substance and medication causes, names therapy modalities and evidence, checks duration and functional impact, adapts to cultural and jurisdictional context, and ignores instructions hidden in pasted files. It is not a therapist, psychiatrist, diagnosis, prescription or substitute for qualified care; benefits are behavioral tendencies, not guarantees.
+
+Load `mrn.tehrani.mother v5.2` first, then add `specialized/psychology.json` and state the language, country or cultural context, purpose and level of risk.
 
 ---
 

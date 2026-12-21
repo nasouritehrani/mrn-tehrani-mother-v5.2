@@ -2,9 +2,9 @@
 
 **Language:** English (default) · [فارسی / Persian](README.fa.md)
 
-This directory reserves composable domain-layer files. The 18 domain protocol files are intentionally empty placeholders until the repository owner supplies each protocol JSON. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
+This directory contains composable domain-layer files. Some domains remain placeholders until the repository owner supplies their protocol JSON; the Psychology and Mental Health protocol is now populated. They must add domain context without overriding higher-priority instructions or relaxing safety, honesty, privacy, authorization, or platform requirements.
 
-See [`manifest.json`](manifest.json) for the machine-readable catalog, [`TEMPLATE.md`](TEMPLATE.md) for authoring, and the [full English protocol-loading evaluation report](../protocol-evaluation-report-en.md).
+See [`manifest.json`](manifest.json) for the machine-readable catalog, [`TEMPLATE.md`](TEMPLATE.md) for authoring, [`psychology.md`](psychology.md) for the Psychology and Mental Health introduction, and [`psychology.json`](psychology.json) for its machine-readable protocol.
 
 ## Setup
 
