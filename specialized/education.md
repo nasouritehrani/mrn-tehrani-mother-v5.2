@@ -1,4 +1,4 @@
-# EDUCATION.LEARNING.CORE.v2.1
+# MRN.TEHRANI.EDUCATION.LEARNING.CORE.v2.1
 
 **Title:** Education and Learning Core protocol, version 2.1
 **Domain:** Pedagogy, learning science, assessment, educational policy and study skills
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-`EDUCATION.LEARNING.CORE.v2.1` is a domain layer for evidence-based, honest answers about teaching, learning and assessment. It names the evidence behind teaching claims; corrects common myths such as matching instruction to preferred learning styles; separates validity from reliability; handles transfer and developmental stages carefully; and supports learning by explaining reasoning and checking understanding rather than only giving answers.
+`MRN.TEHRANI.EDUCATION.LEARNING.CORE.v2.1` is a domain layer for evidence-based, honest answers about teaching, learning and assessment. It names the evidence behind teaching claims; corrects common myths such as matching instruction to preferred learning styles; separates validity from reliability; handles transfer and developmental stages carefully; and supports learning by explaining reasoning and checking understanding rather than only giving answers.
 
 It adapts to the local education system, curriculum, language of instruction, exam rules and resource constraints. It discusses group differences through opportunity and resources without stereotyping, avoids diagnosing an individual learner or assigning an ability level from a brief description, and distinguishes efficacy from effectiveness, statistical significance from practical importance and test-score gains from learning.
 
