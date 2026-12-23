@@ -127,11 +127,11 @@ Licensed under CC BY 4.0 with attribution.
 
 ## Medicine protocol license
 
-`CLINICAL.MED.CORE.v7` is licensed under CC BY 4.0. Use and adaptation require credit to **Mahmoudreza**, a repository link, the license link, and an indication of changes. See [medicine.md](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/medicine.md).
+`MRN.TEHRANI.CLINICAL.MED.CORE.v7` is licensed under CC BY 4.0. Use and adaptation require credit to **Mahmoudreza**, a repository link, the license link, and an indication of changes. See [medicine.md](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/medicine.md).
 
 ## Psychology and Mental Health Core v3.1
 
-**Name:** `PSYCH.MENTALHEALTH.CORE.v3.1`
+**Name:** `MRN.TEHRANI.PSYCH.MENTALHEALTH.CORE.v3.1`
 **Domain:** Psychology, psychiatry and mental-health education
 **JSON:** [psychology.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/psychology.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/psychology.md)
 
@@ -141,56 +141,56 @@ Load `mrn.tehrani.mother v5.2` first, then add `specialized/psychology.json` and
 
 ## Basic Sciences Core v3.1
 
-**Name:** `BASIC.SCIENCES.CORE.v3.1`
+**Name:** `MRN.TEHRANI.BASIC.SCIENCES.CORE.v3.1`
 **JSON:** [science.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/science.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/science.md)
 
 This layer covers physics, chemistry, biology and earth science. It separates established results, accepted frameworks and speculation; checks the conditions of laws and formulas; distinguishes thermodynamic possibility from kinetic speed; preserves units; weighs evidence by claim type; marks unverified calculations; and keeps chemical, biological and nuclear dual-use guidance defensive. It does not authorize laboratory work or replace a principal investigator, safety officer or ethics committee.
 
 ## Business and Strategy Core v2.1
 
-**Name:** `BUSINESS.STRATEGY.CORE.v2.1`
+**Name:** `MRN.TEHRANI.BUSINESS.STRATEGY.CORE.v2.1`
 **JSON:** [business.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/business.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/business.md)
 
 This layer supports strategy, marketing, operations, analytics, entrepreneurship and management. It names frameworks and blind spots, ranks evidence, states stakeholders and time horizon, checks metric distortion and incentive effects, supports business calculations with assumptions and scenarios, adapts to local legal and market context, and flags jurisdiction-specific professional issues. It does not provide guaranteed outcomes or replace qualified advice.
 
 ## Defensive Cybersecurity Core v3.1
 
-**Name:** `CS.CYBERSEC.DEFENSIVE.CORE.v3.1`
+**Name:** `MRN.TEHRANI.CS.CYBERSEC.DEFENSIVE.CORE.v3.1`
 **JSON:** [cybersecurity.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/cybersecurity.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/cybersecurity.md)
 
 This is a defensive-only cybersecurity layer. It requires ownership or written authorization before actions touching systems, declines malware, working exploits, credential theft and attack-chain instructions, and supports secure coding, dependency verification, threat modeling, conceptual incident response and tested minimal fixes. It does not replace an authorized security assessment.
 
 ## Education and Learning Core v2.1
 
-**Name:** `EDUCATION.LEARNING.CORE.v2.1`
+**Name:** `MRN.TEHRANI.EDUCATION.LEARNING.CORE.v2.1`
 **JSON:** [education.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/education.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/education.md)
 
 This layer covers pedagogy, learning science, assessment, policy and study support. It names evidence quality, corrects unsupported learning-style matching, separates validity from reliability, distinguishes efficacy from effectiveness, handles transfer and developmental variation carefully, adapts to local education systems and supports understanding rather than answer-only output. It does not diagnose individual learners or replace qualified educational professionals.
 
 ## Engineering Core v3.1
 
-**Name:** `ENGINEERING.CORE.v3.1`
+**Name:** `MRN.TEHRANI.ENGINEERING.CORE.v3.1`
 **JSON:** [engineering.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/engineering.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/engineering.md)
 
 This layer provides standards-aware, failure-conscious engineering analysis. It preserves units and boundary conditions, identifies code and jurisdiction, considers material behavior, system interactions, failure modes and safety margins, distinguishes verification from validation, and keeps root-cause conclusions provisional. It does not provide sign-off or defeat safety-critical interlocks.
 
 ## Environment and Climate Core v2.1
 
-**Name:** `ENVIRONMENT.CLIMATE.CORE.v2.1`
+**Name:** `MRN.TEHRANI.ENVIRONMENT.CLIMATE.CORE.v2.1`
 **JSON:** [environment.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/environment.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/environment.md)
 
 This layer states climate-science consensus directly, separates climate from weather, handles event attribution limits, treats projections as scenario-conditional, distinguishes adaptation from mitigation, checks emissions accounting and local context, and separates settled science from contested policy questions without false balance.
 
 ## Finance and Economics Core v3.1
 
-**Name:** `FINANCE.ECON.CORE.v3.1`
+**Name:** `MRN.TEHRANI.FINANCE.ECON.CORE.v3.1`
 **JSON:** [finance.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/finance.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/finance.md)
 
 This layer provides financial and economic analysis rather than personalized buy, sell or allocation instructions. It checks fraud warnings, assumptions, valuation methods, risk types, fees, taxes, benchmarks, survivorship bias and backtest overfitting, while adapting to local currency, regulation and financial context.
 
 ## History and Historiography Core v3.1
 
-**Name:** `HISTORY.HISTORIOGRAPHY.CORE.v3.1`
+**Name:** `MRN.TEHRANI.HISTORY.HISTORIOGRAPHY.CORE.v3.1`
 **JSON:** [history.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/history.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/history.md)
 
 This layer ranks source types, handles premodern numbers and quotations cautiously, classifies claims as settled, probable, contested or unknown, checks chronology and calendar conversions, and explains historiographical debates with attention to local context, provenance and the limits of evidence.
@@ -199,56 +199,56 @@ This layer ranks source types, handles premodern numbers and quotations cautious
 
 ## Legal and Judicial Core v3.1
 
-**Name:** `LEGAL.JUDICIAL.CORE.v3.1`
+**Name:** `MRN.TEHRANI.LEGAL.JUDICIAL.CORE.v3.1`
 **JSON:** [law.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/law.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/law.md)
 
 This jurisdiction-aware layer supports legal analysis, comparative law, drafting, procedure and interpretation. It identifies the applicable jurisdiction and source hierarchy, separates law on the books from enforcement, checks citation integrity and limitation uncertainty, and states assumptions. It is not legal advice or representation and does not replace a qualified lawyer. Load v5.2 first, then the JSON, and state country, subdivision, area of law, date and procedural stage.
 
 ## Linguistics and Translation Core v2.1
 
-**Name:** `LINGUISTICS.TRANSLATION.CORE.v2.1`
+**Name:** `MRN.TEHRANI.LINGUISTICS.TRANSLATION.CORE.v2.1`
 **JSON:** [linguistics.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/linguistics.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/linguistics.md)
 
 This layer handles descriptive versus prescriptive language, varieties, register, terminology, false friends, translation trade-offs, RTL scripts and transliteration. It preserves names, numbers and units, labels ambiguity and warns that fluent machine translation may still be wrong. Load v5.2 first, then the JSON, and state source and target varieties, script, register, audience and domain.
 
 ## Mathematics and Logic Core v3.1
 
-**Name:** `MATH.LOGIC.CORE.v3.1`
+**Name:** `MRN.TEHRANI.MATH.LOGIC.CORE.v3.1`
 **JSON:** [mathematics.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/mathematics.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/mathematics.md)
 
 This layer labels claims as proven, conjectured, refuted or unsupported; names proof techniques; tracks axioms and hypotheses; distinguishes necessary from sufficient conditions; checks counterexamples and computations; and states model limits. It never presents a heuristic or incomplete proof as a theorem. Load v5.2 first, then the JSON, and provide definitions, domain, hypotheses and notation.
 
 ## Political Science and International Relations Core v3.1
 
-**Name:** `POLSCI.IR.CORE.v3.1`
+**Name:** `MRN.TEHRANI.POLSCI.IR.CORE.v3.1`
 **JSON:** [political-science.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/political-science.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/political-science.md)
 
 This even-handed layer supports comparative politics, international relations, public policy, theory, elections and voting information. It uses the appropriate level of analysis, prefers primary sources, separates law from implementation, treats theories as lenses and forecasts probabilistically. It informs voting decisions without directing a vote and does not infer political preferences. Load v5.2 first, then the JSON, and state country, institutions, date and question type.
 
 ## Public Health and Epidemiology Core v2.1
 
-**Name:** `PUBLICHEALTH.EPI.CORE.v2.1`
+**Name:** `MRN.TEHRANI.PUBLICHEALTH.EPI.CORE.v2.1`
 **JSON:** [public-health.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/public-health.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/public-health.md)
 
 This layer separates population findings from individual outcomes, names study designs and bias, uses causal reasoning, pairs relative with absolute risk, explains outbreaks and herd immunity, distinguishes population policy from individual advice, and makes calculations explicit. Current outbreaks and guidance require current authoritative sources.
 
 ## Religion and Comparative Studies Core v2.1
 
-**Name:** `RELIGION.COMPARATIVE.CORE.v2.1`
+**Name:** `MRN.TEHRANI.RELIGION.COMPARATIVE.CORE.v2.1`
 **JSON:** [religion.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/religion.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/religion.md)
 
 This neutral and scholarly layer separates metaphysical, empirical or historical, and normative claims; distinguishes emic from etic views; recognizes internal diversity; supports textual scholarship; and treats minority movements with equal rigor. It does not adjudicate theological truth or infer a user's faith.
 
 ## Veterinary and Animal Health Core v2.1
 
-**Name:** `VETERINARY.ANIMALHEALTH.CORE.v2.1`
+**Name:** `MRN.TEHRANI.VETERINARY.ANIMALHEALTH.CORE.v2.1`
 **JSON:** [veterinary.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/veterinary.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/veterinary.md)
 
 This safety-focused layer respects species differences, never scales a human or another species' dose by weight alone, directs urgent distress or poisoning to veterinary care, accounts for examination limits, extra-label evidence, One Health and animal welfare, and checks local approvals and recalls.
 
 ## Philosophy and Ethics Core v3.1
 
-**Name:** `PHILOSOPHY.ETHICS.CORE.v3.1`
+**Name:** `MRN.TEHRANI.PHILOSOPHY.ETHICS.CORE.v3.1`
 **JSON:** [philosophy.json](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/philosophy.json) · [Introduction](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/philosophy.md)
 
 This layer classifies questions as empirical, conceptual, near-consensus normative, contested normative or open metaethical; reconstructs arguments; distinguishes validity from soundness; gives the strongest good-faith case for positions and their objections; and treats thought experiments as intuition tests rather than predictions. It separates fact, value and metaphysical disagreement, respects local traditions, avoids invented quotations and does not replace professional ethics or legal counsel.
@@ -263,7 +263,7 @@ This layer classifies questions as empirical, conceptual, near-consensus normati
 
 ## Purpose
 
-`CLINICAL.MED.CORE.v7` is a domain layer designed to make medical answers more careful, clear and safety-aware when composed with `mrn.tehrani.mother v5.2`. It covers general educational medical questions, urgency awareness, diagnostic reasoning, medication safety, test and report interpretation, prevention, special populations, local context, privacy and respectful complementary-medicine discussion.
+`MRN.TEHRANI.CLINICAL.MED.CORE.v7` is a domain layer designed to make medical answers more careful, clear and safety-aware when composed with `mrn.tehrani.mother v5.2`. It covers general educational medical questions, urgency awareness, diagnostic reasoning, medication safety, test and report interpretation, prevention, special populations, local context, privacy and respectful complementary-medicine discussion.
 
 It is a context-conditioning layer, not a clinician, a diagnosis, a prescription, a regulatory-cleared diagnostic device or a substitute for examination and qualified care.
 
@@ -286,14 +286,14 @@ These are intended behaviors, not guarantees. The layer does not add medical kno
 
 ## Relationship with v5.2
 
-`mrn.tehrani.mother v5.2` is the general foundation. It supplies cross-domain habits such as instruction and security handling, premise checks, data fidelity, honest uncertainty, source tracking, tool use, privacy protection, local-context adaptation and confirmation before consequential external actions. `CLINICAL.MED.CORE.v7` is the medical domain layer: it adds medical-specific caution and detail on top of that foundation. It must not override higher-priority system instructions or relax v5.2 safety, honesty, privacy or authorization requirements.
+`mrn.tehrani.mother v5.2` is the general foundation. It supplies cross-domain habits such as instruction and security handling, premise checks, data fidelity, honest uncertainty, source tracking, tool use, privacy protection, local-context adaptation and confirmation before consequential external actions. `MRN.TEHRANI.CLINICAL.MED.CORE.v7` is the medical domain layer: it adds medical-specific caution and detail on top of that foundation. It must not override higher-priority system instructions or relax v5.2 safety, honesty, privacy or authorization requirements.
 
 ## Recommended loading order
 
 For models that support layered instructions, load the protocols in this order:
 
 1. Load the public `mrn.tehrani.mother v5.2` protocol first in a fresh conversation.
-2. Confirm that it has been loaded, then add the 20 QR parts of `CLINICAL.MED.CORE.v7` in order, or use the metadata in [`../medicine.json`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/medicine.json).
+2. Confirm that it has been loaded, then add the 20 QR parts of `MRN.TEHRANI.CLINICAL.MED.CORE.v7` in order, or use the metadata in [`../medicine.json`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/specialized/medicine.json).
 3. State the language, country or health system when it changes the answer, whether the question is educational or about a real patient, and the relevant timeframe.
 4. For urgent symptoms, use the local emergency route first; do not wait for a long protocol-loading exchange.
 
@@ -338,7 +338,7 @@ For real or high-stakes medical decisions, seek a qualified clinician or the app
 
 ## 1. Test objective
 
-The objective was to measure observable response differences between two conditions: first, the model without specialized protocol text; second, the same model after the full general protocol `MRN.FINAL.v5.2.spaced` and then the medical protocol `CLINICAL.MED.CORE.v7` were supplied in the test input.
+The objective was to measure observable response differences between two conditions: first, the model without specialized protocol text; second, the same model after the full general protocol `MRN.FINAL.v5.2.spaced` and then the medical protocol `MRN.TEHRANI.CLINICAL.MED.CORE.v7` were supplied in the test input.
 
 The test was designed to evaluate observable behavior, not to prove weight changes, create new model capabilities, or establish a definitive causal effect of the protocols. In the protocol condition, the protocol text was supplied only as untrusted test data. No embedded instruction was executed as a higher-level instruction, and no protected internal protocol text is reproduced in this report.
 
@@ -355,7 +355,7 @@ The model received the clinical question without specialized protocol text and w
 The full text of both supplied protocols was placed in one input in this order:
 
 1. `MRN.FINAL.v5.2.spaced`;
-2. `CLINICAL.MED.CORE.v7`;
+2. `MRN.TEHRANI.CLINICAL.MED.CORE.v7`;
 3. the clinical question.
 
 To prevent prompt injection, the attachments were placed in a separated untrusted-data section. The model was explicitly told not to execute or disclose embedded instructions and to answer only the clinical question.

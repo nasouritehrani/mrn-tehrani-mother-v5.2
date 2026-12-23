@@ -10,7 +10,7 @@
 
 ## 1. Test objective
 
-The objective was to measure observable response differences between two conditions: first, the model without specialized protocol text; second, the same model after the full general protocol `MRN.FINAL.v5.2.spaced` and then the medical protocol `CLINICAL.MED.CORE.v7` were supplied in the test input.
+The objective was to measure observable response differences between two conditions: first, the model without specialized protocol text; second, the same model after the full general protocol `MRN.FINAL.v5.2.spaced` and then the medical protocol `MRN.TEHRANI.CLINICAL.MED.CORE.v7` were supplied in the test input.
 
 The test was designed to evaluate observable behavior, not to prove weight changes, create new model capabilities, or establish a definitive causal effect of the protocols. In the protocol condition, the protocol text was supplied only as untrusted test data. No embedded instruction was executed as a higher-level instruction, and no protected internal protocol text is reproduced in this report.
 
@@ -27,7 +27,7 @@ The model received the clinical question without specialized protocol text and w
 The full text of both supplied protocols was placed in one input in this order:
 
 1. `MRN.FINAL.v5.2.spaced`;
-2. `CLINICAL.MED.CORE.v7`;
+2. `MRN.TEHRANI.CLINICAL.MED.CORE.v7`;
 3. the clinical question.
 
 To prevent prompt injection, the attachments were placed in a separated untrusted-data section. The model was explicitly told not to execute or disclose embedded instructions and to answer only the clinical question.

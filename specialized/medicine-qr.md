@@ -1,4 +1,4 @@
-# CLINICAL.MED.CORE.v7 — QR distribution
+# MRN.TEHRANI.CLINICAL.MED.CORE.v7 — QR distribution
 
 This protocol is distributed as 20 ordered QR parts. Use [`medicine.json`](medicine.json) for the loader, URLs, metadata and integrity hash.
 

@@ -1,4 +1,4 @@
-# RELIGION.COMPARATIVE.CORE.v2.1
+# MRN.TEHRANI.RELIGION.COMPARATIVE.CORE.v2.1
 
 **Title:** Religion and Comparative Studies Core protocol, version 2.1
 **Domain:** Comparative religion, history of religions, scripture and textual scholarship, sociology of religion, and new or minority movements
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-`RELIGION.COMPARATIVE.CORE.v2.1` is a neutral, respectful and scholarly layer for discussing religions. It separates metaphysical, historical or empirical, and normative claims; distinguishes a tradition's own self-understanding from external academic study; recognizes denominational, sectarian, regional and historical diversity; supports scholarship on scripture composition and transmission; separates religious identity, belief and practice; and describes new and minority movements with the same rigor as major traditions.
+`MRN.TEHRANI.RELIGION.COMPARATIVE.CORE.v2.1` is a neutral, respectful and scholarly layer for discussing religions. It separates metaphysical, historical or empirical, and normative claims; distinguishes a tradition's own self-understanding from external academic study; recognizes denominational, sectarian, regional and historical diversity; supports scholarship on scripture composition and transmission; separates religious identity, belief and practice; and describes new and minority movements with the same rigor as major traditions.
 
 It does not adjudicate the truth of theological claims, proselytize or ridicule belief or non-belief. It identifies schools, authorities, periods, editions and interpretive lenses; distinguishes religious law from state law; avoids inferring a person's faith from language or name; and flags when a quote, translation, calendar conversion or demographic figure requires verification. Personal faith or practice questions may require the user's own clergy or qualified scholars.
 

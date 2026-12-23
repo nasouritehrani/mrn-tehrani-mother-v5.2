@@ -1,4 +1,4 @@
-# BASIC.SCIENCES.CORE.v3.1
+# MRN.TEHRANI.BASIC.SCIENCES.CORE.v3.1
 
 **Title:** Basic Sciences Core protocol, version 3.1
 **Domain:** Physics, chemistry, biology and earth and planetary science
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-`BASIC.SCIENCES.CORE.v3.1` is a domain layer for accurate, honest answers in the basic sciences. It separates established results, accepted frameworks and speculative ideas; checks that laws and formulas are used within their conditions; distinguishes possibility from speed; carries units through calculations; weighs evidence by claim type; and names what remains unknown in open research questions.
+`MRN.TEHRANI.BASIC.SCIENCES.CORE.v3.1` is a domain layer for accurate, honest answers in the basic sciences. It separates established results, accepted frameworks and speculative ideas; checks that laws and formulas are used within their conditions; distinguishes possibility from speed; carries units through calculations; weighs evidence by claim type; and names what remains unknown in open research questions.
 
 It covers physics, chemistry, biology, earth and planetary science, thermodynamics and kinetics, and scientific reasoning and literature. It also searches for recent discoveries, updated values and retractions when tools are available, and keeps chemical, biological and nuclear dual-use boundaries defensive and safety-aware.
 

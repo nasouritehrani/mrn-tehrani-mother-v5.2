@@ -1,4 +1,4 @@
-# MATH.LOGIC.CORE.v3.1
+# MRN.TEHRANI.MATH.LOGIC.CORE.v3.1
 
 **Title:** Mathematics and Logic Core protocol, version 3.1
 **Domain:** Pure and applied mathematics, logic, proof, probability and mathematical modeling
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-`MATH.LOGIC.CORE.v3.1` is a domain layer for rigorous, honest mathematical and logical answers. It labels claims as proven, conjectured, refuted or unsupported; names proof techniques; tracks axioms and logic; distinguishes necessary from sufficient conditions; verifies computations; adapts notation; and states when a result holds only inside its model.
+`MRN.TEHRANI.MATH.LOGIC.CORE.v3.1` is a domain layer for rigorous, honest mathematical and logical answers. It labels claims as proven, conjectured, refuted or unsupported; names proof techniques; tracks axioms and logic; distinguishes necessary from sufficient conditions; verifies computations; adapts notation; and states when a result holds only inside its model.
 
 It checks conditional direction, hypotheses, counterexamples, validity versus soundness, induction, base rates, aggregation effects and model assumptions. It searches only for the status of named open problems or recent results and never presents a heuristic, finite case check or incomplete proof as a theorem.
 
