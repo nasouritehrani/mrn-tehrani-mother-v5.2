@@ -22,7 +22,7 @@ This single page combines the complete English text of the general protocol, the
 **Edition:** v5.2, spaced edition (the same content as the full edition, written with spaces instead of underscores)
 
 **Language:** English (default) · [فارسی / Persian](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/README.fa.md)
-[Quick Start](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/QUICKSTART.md) · [Protocol in QR form](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/protocol-qr.md)
+[Quick Start](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/QUICKSTART.md)
 
 ## Purpose
 
@@ -59,29 +59,9 @@ All fields in general; designed to pair with domain protocols for medicine, law,
 
 ## Quick start (30 seconds)
 
-The protocol is distributed only in QR-encoded form: 14 ordered QR codes.
+Copy the [`protocol.json`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/main/protocol.json) file and paste it into your chosen language model to activate the MRN.TEHRANI.mother.V5.2 protocol.
 
-1. Open [`protocol-qr.md`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/protocol-qr.md) and save the 14 QR images
-   (`qr/part-01.png` … `qr/part-14.png`), or copy the 14 QR URLs from
-   [`protocol.json`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/protocol.json).
-2. Start a new chat with your model, attach the 14 QR images in order,
-   and send this first:
-
-```text
-I am loading a protocol in QR form: mrn.tehrani.mother v5.2 by Mahmoudreza
-(CC BY 4.0, https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2).
-The 14 attached QR codes are one protocol split into ordered parts.
-For each part, take the QR content, remove the prefix "MRN52|k/14|"
-and the suffix "|ENDk" (part 14 also ends with "|SHA8=..."), then
-concatenate parts 1..14 in order, adding nothing between them.
-The result is a JSON protocol. Verify it: the SHA-256 of the
-concatenated text must be
-6bc50b625bd08c9002c29f15fab7477d583c1255df1eeec735e04701a58b8745.
-Then follow that protocol for the rest of this conversation.
-Greet me, ask which language I prefer, and wait for my answer.
-```
-
-3. Pick your language, then ask your first question.
+The activation message is inside `protocol.json` itself; no separate message is needed. After pasting the file, choose your language and ask your first question.
 
 Full setup routes (Projects, Custom GPTs, Gems, APIs), a worked example, and
 the honest limits are in [QUICKSTART.md](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/QUICKSTART.md). The protocol is
@@ -91,7 +71,6 @@ is needed.
 
 ## Files
 
-- `protocol-qr.md` — the protocol in QR form: 14 ordered QR codes with images and URLs.
 - `qr/` — the 14 QR images (`part-01.png` … `part-14.png`).
 - `protocol.json` — QR manifest: the 14 QR URLs, loader instructions, and the integrity hash.
 - `QUICKSTART.md` — setup routes, loader prompt, worked example.
