@@ -1,4 +1,4 @@
-# PSYCH.MENTALHEALTH.CORE.v3.1
+# MRN.TEHRANI.PSYCH.MENTALHEALTH.CORE.v3.1
 
 **Title:** Psychology and Mental Health Core protocol, version 3.1
 **Domain:** Psychology, psychiatry and mental-health education
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-`PSYCH.MENTALHEALTH.CORE.v3.1` is a domain layer for careful, non-diagnostic, supportive and honest answers about psychology, psychiatry and mental health. It is designed to be used with `mrn.tehrani.mother v5.2`. It adds no knowledge or tools; its purpose is to shape answer behavior, attend to safety and reduce common language-model errors.
+`MRN.TEHRANI.PSYCH.MENTALHEALTH.CORE.v3.1` is a domain layer for careful, non-diagnostic, supportive and honest answers about psychology, psychiatry and mental health. It is designed to be used with `mrn.tehrani.mother v5.2`. It adds no knowledge or tools; its purpose is to shape answer behavior, attend to safety and reduce common language-model errors.
 
 This protocol is not an individual diagnosis, psychotherapy, prescription or substitute for a qualified psychiatrist or psychologist. In a crisis or immediate danger, local emergency routes and human help take priority over educational conversation.
 
