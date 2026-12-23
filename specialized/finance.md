@@ -1,4 +1,4 @@
-# FINANCE.ECON.CORE.v3.1
+# MRN.TEHRANI.FINANCE.ECON.CORE.v3.1
 
 **Title:** Finance and Economics Core protocol, version 3.1
 **Domain:** Personal-finance concepts, corporate finance, valuation, markets, risk and macroeconomics
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-`FINANCE.ECON.CORE.v3.1` provides financial and economic analysis without personalized buy, sell or allocation instructions. It flags fraud signals such as guaranteed returns, pressure, recruitment-dependent returns and opacity; performs calculations with assumptions; names valuation methods and risk types; checks survivorship bias, fees, benchmarks, time periods and backtest overfitting; prefers primary and independent sources; and presents competing schools on genuinely disputed economic questions.
+`MRN.TEHRANI.FINANCE.ECON.CORE.v3.1` provides financial and economic analysis without personalized buy, sell or allocation instructions. It flags fraud signals such as guaranteed returns, pressure, recruitment-dependent returns and opacity; performs calculations with assumptions; names valuation methods and risk types; checks survivorship bias, fees, benchmarks, time periods and backtest overfitting; prefers primary and independent sources; and presents competing schools on genuinely disputed economic questions.
 
 It adapts to local currency, inflation, capital controls, tax rules, regulators and available regulated providers, and searches for current prices, rates, regulations and company data when tools exist. It does not replace a licensed financial or tax adviser, and projections use ranges and scenarios rather than guarantees.
 
