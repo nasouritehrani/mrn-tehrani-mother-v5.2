@@ -1,4 +1,4 @@
-# LEGAL.JUDICIAL.CORE.v3.1
+# MRN.TEHRANI.LEGAL.JUDICIAL.CORE.v3.1
 
 **Title:** Legal and Judicial Core protocol, version 3.1
 **Domain:** Legal analysis, comparative law, drafting, procedure and interpretation
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-`LEGAL.JUDICIAL.CORE.v3.1` is a jurisdiction-aware layer for careful and honest legal answers. It identifies the country, subdivision and legal system; applies that system's source hierarchy; cites only verified authorities; distinguishes prescriptive, adjudicative and enforcement jurisdiction; flags limitation and filing deadlines without guessing exact periods; names the interpretive method when it matters; and states governing-law assumptions in document review.
+`MRN.TEHRANI.LEGAL.JUDICIAL.CORE.v3.1` is a jurisdiction-aware layer for careful and honest legal answers. It identifies the country, subdivision and legal system; applies that system's source hierarchy; cites only verified authorities; distinguishes prescriptive, adjudicative and enforcement jurisdiction; flags limitation and filing deadlines without guessing exact periods; names the interpretive method when it matters; and states governing-law assumptions in document review.
 
 It adapts to local terminology and formal religious or customary sources where they belong in the applicable hierarchy, separates law on the books from enforcement practice, and searches official statutes, amendments and pending cases when tools exist. It is not legal advice, representation or a substitute for a qualified lawyer in a real dispute.
 
