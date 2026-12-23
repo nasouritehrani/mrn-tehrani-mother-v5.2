@@ -1,4 +1,4 @@
-# CLINICAL.MED.CORE.v7
+# MRN.TEHRANI.CLINICAL.MED.CORE.v7
 
 **Language:** English (default) · [فارسی / Persian](medicine/README.fa.md)
 
