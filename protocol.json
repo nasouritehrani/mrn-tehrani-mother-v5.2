@@ -5,6 +5,7 @@
   "license": "CC BY 4.0",
   "encoding": "QR code, 14 ordered parts (MRN52). The protocol text is distributed only in this QR-encoded form.",
   "loader": "The 14 blocks below are one protocol split into ordered parts. For each block, take only the value after \"data=\", URL-decode it (UTF-8), remove the prefix \"MRN52|k/14|\" and the suffix \"|ENDk\" (part 14 also ends with \"|SHA8=...\"), then concatenate parts 1..14 in order, adding nothing between them. Spaces inside the decoded text (written as %20) belong to the text and must be kept. The result is a JSON protocol.",
+  "activation": "Copy this whole file and paste it into your chosen language model to activate the MRN.TEHRANI.mother.V5.2 protocol. First follow the \"loader\" instructions in this file to decode and reconstruct the protocol, verify its SHA-256 against the \"integrity\" value, then follow that protocol for the rest of the conversation. Greet the user, ask which language they prefer, and wait for their answer.",
   "integrity": {
     "sha256_of_decoded_concatenation": "6bc50b625bd08c9002c29f15fab7477d583c1255df1eeec735e04701a58b8745",
     "sha8": "6bc50b62",
