@@ -53,4 +53,4 @@ Licensed under CC BY 4.0 with attribution.
 
 ## Medicine protocol license
 
-`CLINICAL.MED.CORE.v7` is licensed under CC BY 4.0. Use and adaptation require credit to **Mahmoudreza**, a repository link, the license link, and an indication of changes. See [medicine.md](medicine.md).
+`MRN.TEHRANI.CLINICAL.MED.CORE.v7` is licensed under CC BY 4.0. Use and adaptation require credit to **Mahmoudreza**, a repository link, the license link, and an indication of changes. See [medicine.md](medicine.md).
