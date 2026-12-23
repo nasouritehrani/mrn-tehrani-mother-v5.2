@@ -7,7 +7,7 @@
 **Edition:** v5.2, spaced edition (the same content as the full edition, written with spaces instead of underscores)
 
 **Language:** English (default) · [فارسی / Persian](README.fa.md)
-[Quick Start](QUICKSTART.md) · [Protocol in QR form](protocol-qr.md)
+[Quick Start](QUICKSTART.md)
 
 **Complete English suite:** [view all four protocol sections on one page](protocol-suite-en.md)
 
@@ -60,7 +60,6 @@ is needed.
 
 ## Files
 
-- `protocol-qr.md` — the protocol in QR form: 14 ordered QR codes with images and URLs.
 - `qr/` — the 14 QR images (`part-01.png` … `part-14.png`).
 - `protocol.json` — QR manifest: the 14 QR URLs, loader instructions, and the integrity hash.
 - `QUICKSTART.md` — setup routes, loader prompt, worked example.
