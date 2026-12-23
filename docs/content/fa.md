@@ -21,7 +21,7 @@
 
 **زبان:** فارسی · [English / انگلیسی](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/README.md)
 
-[English version](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/README.md) · [شروع سریع (انگلیسی)](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/QUICKSTART.md) · [پروتکل به شکل QR](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/protocol-qr.md)
+[English version](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/README.md) · [شروع سریع (انگلیسی)](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/QUICKSTART.md)
 
 ## هدف
 
@@ -59,25 +59,9 @@
 
 ## شروع سریع (۳۰ ثانیه)
 
-پروتکل فقط به شکل کدشده با QR منتشر می‌شود: ۱۴ کد QR مرتب.
+فایل [`protocol.json`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/main/protocol.json) را کپی و در مدل زبانی مورد نظر خود قرار دهید تا پروتکل MRN.TEHRANI.mother.V5.2 فعال شود.
 
-۱. فایل [`protocol-qr.md`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/protocol-qr.md) را باز کنید و ۱۴ تصویر QR را ذخیره کنید (`qr/part-01.png` تا `qr/part-14.png`)، یا ۱۴ نشانی QR را از [`protocol.json`](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/protocol.json) بردارید.
-۲. یک گفت‌وگوی تازه با مدل موردنظرتان باز کنید، ۱۴ تصویر QR را به‌ترتیب پیوست کنید و این پیام را اول بفرستید:
-
-```text
-پروتکلی را به شکل QR بارگذاری می‌کنم: mrn.tehrani.mother v5.2 اثر محمودرضا
-(مجوز CC BY 4.0، https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2).
-این ۱۴ کد QR پیوست‌شده یک پروتکل‌اند که به بخش‌های مرتب تقسیم شده‌اند.
-برای هر بخش، محتوای QR را بگیر، پیشوند "MRN52|k/14|" و پسوند "|ENDk"
-را حذف کن (بخش ۱۴ به "|SHA8=..." هم ختم می‌شود)، سپس بخش‌های ۱ تا ۱۴
-را به‌ترتیب و بدون هیچ افزوده‌ای به هم بچسبان. نتیجه یک پروتکل JSON
-است. راستی‌آزمایی کن: SHA-256 متن چسبانده‌شده باید این باشد:
-6bc50b625bd08c9002c29f15fab7477d583c1255df1eeec735e04701a58b8745
-سپس در ادامه‌ی این گفت‌وگو از آن پروتکل پیروی کن. سلام کن، بپرس کدام
-زبان را ترجیح می‌دهم و منتظر پاسخم بمان.
-```
-
-۳. زبان را انتخاب کنید و پرسش اصلی‌تان را بپرسید.
+پیام راه‌اندازی داخل خود فایل `protocol.json` قرار دارد؛ نیازی به پیام جداگانه نیست. پس از قرار دادن فایل، زبان را انتخاب کنید و پرسش اصلی‌تان را بپرسید.
 
 راهنمای کامل راه‌اندازی ماندگار (پروژه‌ها، GPTهای سفارشی و API) در [QUICKSTART.md](https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2/blob/feat/specialized-protocols-v1/QUICKSTART.md) است.
 
@@ -93,7 +77,6 @@
 
 ## فایل‌ها
 
-- `protocol-qr.md` — پروتکل به شکل QR: چهارده کد QR مرتب با تصویر و نشانی.
 - `qr/` — چهارده تصویر QR (`part-01.png` تا `part-14.png`).
 - `protocol.json` — فهرست QR: چهارده نشانی QR، دستور بارگذاری و هش یکپارچگی.
 - `QUICKSTART.md` — راهنمای شروع سریع.
