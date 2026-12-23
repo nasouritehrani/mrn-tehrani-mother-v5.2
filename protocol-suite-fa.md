@@ -21,7 +21,7 @@
 
 **زبان:** فارسی · [English / انگلیسی](README.md)
 
-[English version](README.md) · [شروع سریع (انگلیسی)](QUICKSTART.md) · [پروتکل به شکل QR](protocol-qr.md)
+[English version](README.md) · [شروع سریع (انگلیسی)](QUICKSTART.md)
 
 ## هدف
 
@@ -77,7 +77,6 @@
 
 ## فایل‌ها
 
-- `protocol-qr.md` — پروتکل به شکل QR: چهارده کد QR مرتب با تصویر و نشانی.
 - `qr/` — چهارده تصویر QR (`part-01.png` تا `part-14.png`).
 - `protocol.json` — فهرست QR: چهارده نشانی QR، دستور بارگذاری و هش یکپارچگی.
 - `QUICKSTART.md` — راهنمای شروع سریع.
