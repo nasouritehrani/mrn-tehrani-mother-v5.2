@@ -15,36 +15,11 @@ replace a qualified professional where one is needed.
 
 ## The 30-second way (any chat model)
 
-1. Open [`protocol-qr.md`](protocol-qr.md) and save the 14 QR images
-   (`qr/part-01.png` … `qr/part-14.png`), or copy the 14 QR URLs from
-   [`protocol.json`](protocol.json).
-2. Start a new chat, attach the 14 QR images in order, and send this
-   message first:
+Copy the [`protocol.json`](protocol.json) file and paste it into your chosen language model to activate the MRN.TEHRANI.mother.V5.2 protocol.
 
-```text
-I am loading a protocol in QR form: mrn.tehrani.mother v5.2 by Mahmoudreza
-(CC BY 4.0, https://github.com/nasouritehrani/mrn-tehrani-mother-v5.2).
-The 14 attached QR codes are one protocol split into ordered parts.
-For each part, take the QR content, remove the prefix "MRN52|k/14|"
-and the suffix "|ENDk" (part 14 also ends with "|SHA8=..."), then
-concatenate parts 1..14 in order, adding nothing between them.
-The result is a JSON protocol. Verify it: the SHA-256 of the
-concatenated text must be
-6bc50b625bd08c9002c29f15fab7477d583c1255df1eeec735e04701a58b8745.
-Then follow that protocol for the rest of this conversation.
-Greet me, ask which language I prefer, and wait for my answer.
-```
-
-3. Answer the language question, then ask your first real question.
+The activation message is inside `protocol.json` itself; no separate message is needed. After pasting the file, answer the language question, then ask your first real question.
 
 Notes:
-- Attach the images in order (part 1 first). If your app cannot attach
-  images, paste the 14 QR URLs from `protocol.json` instead and keep the
-  same loader message; the model reads each URL's `data=` value.
-- If the model cannot read QR images at all, decode them yourself first:
-  any QR reader gives you the 14 part texts; remove each `MRN52|k/14|`
-  prefix and `|ENDk` suffix, concatenate in order, verify the SHA-256
-  above, and paste the result as your first message.
 - Start a fresh chat for each new session; the protocol lives in context
   only and does not persist between separate chats unless your platform
   saves instructions.
