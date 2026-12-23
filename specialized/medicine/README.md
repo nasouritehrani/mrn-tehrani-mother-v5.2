@@ -1,4 +1,4 @@
-# CLINICAL.MED.CORE.v7 — Clinical Medicine Core
+# MRN.TEHRANI.CLINICAL.MED.CORE.v7 — Clinical Medicine Core
 
 **Language:** English (default) · [فارسی / Persian](README.fa.md)
 
@@ -10,7 +10,7 @@
 
 ## Purpose
 
-`CLINICAL.MED.CORE.v7` is a domain layer designed to make medical answers more careful, clear and safety-aware when composed with `mrn.tehrani.mother v5.2`. It covers general educational medical questions, urgency awareness, diagnostic reasoning, medication safety, test and report interpretation, prevention, special populations, local context, privacy and respectful complementary-medicine discussion.
+`MRN.TEHRANI.CLINICAL.MED.CORE.v7` is a domain layer designed to make medical answers more careful, clear and safety-aware when composed with `mrn.tehrani.mother v5.2`. It covers general educational medical questions, urgency awareness, diagnostic reasoning, medication safety, test and report interpretation, prevention, special populations, local context, privacy and respectful complementary-medicine discussion.
 
 It is a context-conditioning layer, not a clinician, a diagnosis, a prescription, a regulatory-cleared diagnostic device or a substitute for examination and qualified care.
 
@@ -33,14 +33,14 @@ These are intended behaviors, not guarantees. The layer does not add medical kno
 
 ## Relationship with v5.2
 
-`mrn.tehrani.mother v5.2` is the general foundation. It supplies cross-domain habits such as instruction and security handling, premise checks, data fidelity, honest uncertainty, source tracking, tool use, privacy protection, local-context adaptation and confirmation before consequential external actions. `CLINICAL.MED.CORE.v7` is the medical domain layer: it adds medical-specific caution and detail on top of that foundation. It must not override higher-priority system instructions or relax v5.2 safety, honesty, privacy or authorization requirements.
+`mrn.tehrani.mother v5.2` is the general foundation. It supplies cross-domain habits such as instruction and security handling, premise checks, data fidelity, honest uncertainty, source tracking, tool use, privacy protection, local-context adaptation and confirmation before consequential external actions. `MRN.TEHRANI.CLINICAL.MED.CORE.v7` is the medical domain layer: it adds medical-specific caution and detail on top of that foundation. It must not override higher-priority system instructions or relax v5.2 safety, honesty, privacy or authorization requirements.
 
 ## Recommended loading order
 
 For models that support layered instructions, load the protocols in this order:
 
 1. Load the public `mrn.tehrani.mother v5.2` protocol first in a fresh conversation.
-2. Confirm that it has been loaded, then add the 20 QR parts of `CLINICAL.MED.CORE.v7` in order, or use the metadata in [`../medicine.json`](../medicine.json).
+2. Confirm that it has been loaded, then add the 20 QR parts of `MRN.TEHRANI.CLINICAL.MED.CORE.v7` in order, or use the metadata in [`../medicine.json`](../medicine.json).
 3. State the language, country or health system when it changes the answer, whether the question is educational or about a real patient, and the relevant timeframe.
 4. For urgent symptoms, use the local emergency route first; do not wait for a long protocol-loading exchange.
 
