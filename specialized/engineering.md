@@ -1,4 +1,4 @@
-# ENGINEERING.CORE.v3.1
+# MRN.TEHRANI.ENGINEERING.CORE.v3.1
 
 **Title:** Engineering Core protocol, version 3.1
 **Domain:** Engineering disciplines, systems and reliability, standards and codes, and failure analysis
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-`ENGINEERING.CORE.v3.1` is a domain layer for careful, standards-aware and failure-conscious engineering answers. It performs calculations with units, identifies the applicable code or standard and jurisdiction, treats material properties as dependent on temperature and loading history, considers system interactions and single points of failure, and approaches root-cause analysis as provisional rather than certain.
+`MRN.TEHRANI.ENGINEERING.CORE.v3.1` is a domain layer for careful, standards-aware and failure-conscious engineering answers. It performs calculations with units, identifies the applicable code or standard and jurisdiction, treats material properties as dependent on temperature and loading history, considers system interactions and single points of failure, and approaches root-cause analysis as provisional rather than certain.
 
 It examines how designs fail, checks safety margins and fail-safe behavior, distinguishes verification from validation, and searches for current code versions, recalls, advisories and product specifications when tools exist. It does not provide weapons-enabling specifications or defeat safety-critical interlocks.
 
