@@ -12,6 +12,7 @@ This single page combines the complete English text of the general protocol, the
 - [Specialized Protocols](#specialized-protocols)
 - [Clinical Medicine Core v7](#clinical-medicine-core-v7)
 - [Behavioral Evaluation Report](#behavioral-evaluation-report)
+- [Comprehensive Evaluation and Slide Decks](#comprehensive-evaluation-and-slide-decks)
 
 ## General Reasoning and Safety Protocol v5.2
 
@@ -97,6 +98,8 @@ is needed.
 - `QUICKSTART.md` — setup routes, loader prompt, worked example.
 - `README.md` — the English introduction and language entry point.
 - `protocol-evaluation-report-en.md` — the full English behavioral evaluation report.
+- `protocol-evaluation-fa.md` — the comprehensive Persian evaluation of the mother protocol and all 18 specialized protocols.
+- `presentations/` — 12-slide Persian (RTL) and English (LTR) decks of the comprehensive evaluation, as PDF.
 - `CITATION.cff` — citation metadata (powers GitHub's "Cite this repository").
 
 ## Citation
@@ -118,6 +121,12 @@ This work is licensed under the Creative Commons Attribution 4.0 International L
 For composable domain layers, see the [specialized protocol catalog](specialized/README.md).
 
 The sequential-loading evaluation of v5.2 with the medical layer is documented in the [full English evaluation report](protocol-evaluation-report-en.md).
+
+## Comprehensive Evaluation and Slide Decks
+
+The [comprehensive evaluation](protocol-evaluation-fa.md) covers all 19 protocols separately: uses and knowledge domains, correct usage with an example, help for different users and reduced prompt-engineering effort, common language-model errors and mitigation, the specialist role, and the behavioral difference from the base model. It stays at the level of observable function and does not describe internal structure or confidential decision logic.
+
+The same content is available as a 12-slide deck in two reading directions: [Persian, right-to-left](presentations/protocol-evaluation-fa.pdf) and [English, left-to-right](presentations/protocol-evaluation-en.pdf). See the [deck guide](presentations/README.md).
 
 ---
 
