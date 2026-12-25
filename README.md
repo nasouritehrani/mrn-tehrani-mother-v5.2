@@ -66,6 +66,28 @@ is needed.
 - `README.md` — the English introduction and language entry point.
 - `protocol-evaluation-report-en.md` — the full English behavioral evaluation report.
 - `CITATION.cff` — citation metadata (powers GitHub's "Cite this repository").
+- `tools/validate_protocol.py` — verifies the 14 QR manifest entries and decoded SHA-256 integrity.
+
+## Verify the protocol
+
+The repository includes a dependency-free validator:
+
+```bash
+python3 tools/validate_protocol.py
+```
+
+A successful check prints `Validated 14 protocol parts; SHA-256 matches.` and exits with
+status 0. The validator is intended for users who download or redistribute a copy and
+want to confirm that every manifest part is ordered and the decoded JSON is intact.
+
+For development or code changes, run the focused test suite:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution, issue, and pull request guidance.
+Release history is tracked in [CHANGELOG.md](CHANGELOG.md).
 
 ## Citation
 
