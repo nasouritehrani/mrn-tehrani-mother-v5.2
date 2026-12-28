@@ -17,6 +17,8 @@
 
 A general conditioning layer for careful, honest, safe answers across any topic, designed to work alone or together with domain protocols.
 
+**Architecture evaluation:** [English evaluation of MRN.FINAL.v5.2 versus open-source multi-agent frameworks](protocol-architecture-evaluation-en.md) · [فارسی](protocol-architecture-evaluation-fa.md)
+
 ## Full Practical Evaluation Report
 
 # Practical evaluation of the mother protocol v5.2 and specialized protocols
